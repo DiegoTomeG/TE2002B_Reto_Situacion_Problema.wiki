@@ -7,6 +7,8 @@ El desarrollo del nivel 2 consiste en que el personaje principal(alíen) tiene q
 
 ## Comienzo del código
 
+Al inicio del código podemos observar que primeramente hay que importar las librerías para el uso de gif, audios; así como también la creación de objetos para las imágenes de animación, de fondo, los GIFS que se requieren para cada personaje y los diferentes ints y float para todas las características y acciones que vamos a utilizar dentro de nuestro juego.
+
 <html><body><pre>
 <span style="color: #656565;">//Nivel-2&nbsp;&nbsp;XLR8</span>
 <span style="color: #656565;">//Se&nbsp;importan&nbsp;las&nbsp;librerias</span>
@@ -39,11 +41,7 @@ AudioPlayer&nbsp;song,&nbsp;explote;&nbsp;
 </pre></body></html>
 
 
-jhadoianfoanfoenfoianeioanvionbsvioenvioanvioeanvoieanve
-vnenoaivnioeanveaoienvoianveaoiv
-vneanovieainvoieanivnioeainvieoanva
-nawowiacnoiwa
-
+A continuación en el void setup será donde pondremos nuestro tamaño de la pantalla y también definiremos la gravedad del juego, al igual que se definen y crean las variables para poder añadir los gifs para los personajes y fondos; al igual que cargamos los archivos de audio con la variable "minim" y por último creamos la variable "PixelFont" para utilizar esta variable cargándola con el archivo descargado, esta fuente se ocupa ya que el diseño del juego es en pixelart y quisimos darle más diseño al juego.
 
 <html><body><pre>
 <span style="color: #30987F;">void</span> <span style="color: #006698;"><b>setup</b></span>() {
@@ -78,10 +76,7 @@ nawowiacnoiwa
 
 ## Movimiento del personaje
 
-dwnoiqndandoiwanfipawfaw
-fwanoanifiawnfipwaonv
-wavbobaiovnwaniovinwapvnwa
-vwanoivwainvoinwovanoaniv
+Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda.
 
 <html><body><pre>
 <span style="color: #30987F;">void</span> <span style="color: #006698;"><b>draw</b></span>() {  
