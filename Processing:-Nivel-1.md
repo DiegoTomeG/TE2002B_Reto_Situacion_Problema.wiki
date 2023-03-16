@@ -113,5 +113,12 @@ Dentro de la función showScoreL1() solo se presentan los datos guardados dentro
 
 <img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225737558-b815daa0-cbb3-4eef-98b5-de02a351cfdc.png">
 
+<html><body><pre>
+<span style="color: #FF4144;">float</span> xBulSpeed = 15; <span style="color: #5E5E5E;">//Velocidad de los disparos</span>
+<span style="color: #FF4144;">int</span> xBullet, yBullet; <span style="color: #5E5E5E;">//Posiciones del proyectil o disparo </span>
+<span style="color: #FF4144;">int</span> score_lvl3 = 0; <span style="color: #5E5E5E;">//Lleva la puntuaci&#243;n del jugador (se incrementa al eliminar enemigos) </span>
+<span style="color: #FF4144;">int</span> health_lvl3 = 100; <span style="color: #5E5E5E;">//Lleva el conteo de vida (disminuye al contacto con un enemigo)</span>
+<span style="color: #FF4144;">int</span> loopF = 0;
 
+</pre></body></html>
 
