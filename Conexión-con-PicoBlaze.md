@@ -33,34 +33,34 @@ Declaramos los registros para realizar la lectura del acelerómetro:
 
 ## Inicio del programa
 
-**Loop**
+### Loop
 Iniciamos nuestro programa llamando a la sub-rutina delay_1s con el objetivo de disminuir la velocidad con la que vamos realizando la lectura de los datos del acelerómetro.
 
 Para nuestro videojuego, únicamente incluiremos movimientos de izquierda a derecha, por lo que no necesitamos de mucha precisión y por ello basta con realizar un COMPARE a un solo eje (en este caso el eje X). Recordemos que los datos del acelerómetro son de 16 bits, no obstante, realizaremos el COMPARE con los bits más significativos puesto que son estos los de menor sensibilidad, lo que resulta en mayor facilidad para controlar el FPGA.
 
 ![image](https://user-images.githubusercontent.com/128020246/225731420-c882cc40-26ab-4c91-ab6d-26cfb8ab7ac1.png)
 
-**delay_1s**
+### delay_1s
 
 A continuación se muestran la sub-rutina **delay_1s** que nos permitirá disminuir la velocidad en la que se leen los datos del acelerómetro: 
 
 ![image](https://user-images.githubusercontent.com/128020246/225745345-0194a204-9a19-4d83-8703-3c4a78912990.png)
 
-#### Salidas
+## Salidas
 
-**Salida0**
+### Salida0
 
 Tal como podemos observar en el la sección **loop**, cuando se cumple alguna de las condiciones se llama a la subrutina **Salida0** en donde mandará un dato "R" por puerto serial:
 
 ![image](https://user-images.githubusercontent.com/128020246/225745460-5c607d63-b301-42b9-9c56-fcde72cd33a5.png)
 
-**Salida1**
+### Salida1
 
 Igual que en la salida 0, en esta subrutina se asigna el valor de "L" al registro **DatoSerial**. Este registro se mandará por el puerto serial:
 
 ![image](https://user-images.githubusercontent.com/128020246/225745491-9632a209-24ed-4994-9dfa-6628cf5d0532.png)
 
-**tx_uart**
+## tx_uart
 
 Por último, incluimos la sección de código de la subrutina **tx_uart**, la cual es la encargada de mandar los datos por el puerto serial:
 
