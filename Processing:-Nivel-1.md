@@ -4,6 +4,8 @@ El desarrollo del nivel 1 consiste en el que el personaje principal (insecto) de
 ## Comienzo del código 
 La pantalla comienza con el personaje posicionado en las coordenadas (0,0) y un score (scoreL1) de 0, Además de ello se llaman las funciones moveInsecto() que determina el movimiento del personaje y a showScoreL1() mostrando las puntuaciones iniciales así como el valor en tiempo real del acelerómetro.
 
+![alien](https://user-images.githubusercontent.com/94876975/225738166-3512597b-1474-4b4d-bf7d-98b248f22a49.gif)
+
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen2(){ <span style="color: #5E5E5E;">//Agregar personajes y movimiento al nivel 1</span>
 &nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0); <span style="color: #5E5E5E;">//Nuevo fondo vacio</span>
@@ -108,6 +110,5 @@ Dentro de la función showScoreL1() solo se presentan los datos guardados dentro
 
 ![image](https://user-images.githubusercontent.com/94876975/225737558-b815daa0-cbb3-4eef-98b5-de02a351cfdc.png)
 
-![image](https://user-images.githubusercontent.com/94876975/225737719-32f207c1-c8b2-422c-9742-f78274ba0723.png)
 
 
