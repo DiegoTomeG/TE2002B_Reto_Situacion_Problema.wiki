@@ -11,7 +11,7 @@ El desarrollo del nivel 2 consiste en que el personaje principal(alíen) tiene q
 
 Al inicio del código podemos observar que primeramente hay que importar las librerías para el uso de gif, audios; así como también la creación de objetos para las imágenes de animación, de fondo, los GIFS que se requieren para cada personaje y los diferentes ints y float para todas las características y acciones que vamos a utilizar dentro de nuestro juego.
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225749767-03af67c7-192c-4d9a-8c01-ce2d6ee512a7.gif">
+<img width="500" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225749767-03af67c7-192c-4d9a-8c01-ce2d6ee512a7.gif">
 
 <html><body><pre>
 <span style="color: #656565;">//Nivel-2&nbsp;&nbsp;XLR8</span>
@@ -180,7 +180,7 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 Como este nivel tendrá el choque contra el robot, tendremos que poner un sistema de colisiones para que se pueda detectar cuando el alien toque al robot, se hace una comprobación con la declaración de un condicional if donde si la distancia del alíen en x tiene 100 y en Y tiene -100, el robotX detectara esto con el +100 que es el campo de coordenadas de colisiones, con el grounlevel -100 ya que el robot se encuentra igual en el groundlevel y para la distancia en Y que se medirá la colisión empieza desde el grounlevel a la altura del alíen, todo esto mayor a 100 ya que medimos un valor aproximado a lo que será la colisión del alíen ya que el alíen sus dimensiones son de 200 x 200 y es por ello que para todas las variables para las colisiones se puso un valor de 100. Y cuando esto ocurra se mostrara la imagen de la explosión, se reproducirá el sonido de la explosión, la canción de fondo y el juego se detendrán y finalmente se mostrara el mensaje de GAME OVER con la fuente pixeleada.
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225749611-1cd4e662-4f99-47a6-94b1-9aad6fa0c667.gif">
+<img width="200" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225749611-1cd4e662-4f99-47a6-94b1-9aad6fa0c667.gif">
 
 
 <html><body><pre>
