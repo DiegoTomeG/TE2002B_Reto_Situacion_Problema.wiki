@@ -28,6 +28,6 @@ Declaramos los registros que usaremos para la comunicación serial:
 
 Declaramos los registros para realizar la lectura del acelerómetro: 
 
-![image](https://user-images.githubusercontent.com/128020246/225721626-fd6c26b1-763a-49a2-9822-65e2dedabe65.png)
+![image](https://user-images.githubusercontent.com/128020246/225721782-c0cf41b6-9110-46f6-8c07-fee55da25e71.png)
 
 
