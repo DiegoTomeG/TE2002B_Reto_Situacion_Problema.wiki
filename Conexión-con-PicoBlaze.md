@@ -31,3 +31,18 @@ Declaramos los registros para realizar la lectura del acelerómetro:
 ![image](https://user-images.githubusercontent.com/128020246/225721782-c0cf41b6-9110-46f6-8c07-fee55da25e71.png)
 
 
+### Inicio del programa
+
+#### Loop
+Iniciamos nuestro programa llamando a la sub-rutina delay_1s con el objetivo de disminuir la velocidad con la que vamos realizando la lectura de los datos del acelerómetro.
+
+Para nuestro videojuego, únicamente incluiremos movimientos de izquierda a derecha, por lo que no necesitamos de mucha precisión y por ello basta con realizar un COMPARE a un solo eje (en este caso el eje X). Recordemos que los datos del acelerómetro son de 16 bits, no obstante, realizaremos el COMPARE con los bits más significativos puesto que son estos los de menor sensibilidad, lo que resulta en mayor facilidad para controlar el FPGA.
+
+![image](https://user-images.githubusercontent.com/128020246/225731420-c882cc40-26ab-4c91-ab6d-26cfb8ab7ac1.png)
+
+
+
+![image](https://user-images.githubusercontent.com/128020246/225729315-2357714e-8343-4883-941f-6962ff9f1729.png)
+
+
+![image](https://user-images.githubusercontent.com/128020246/225729395-f49ce1a3-0817-49ed-91a9-ead030fe5d6f.png)
