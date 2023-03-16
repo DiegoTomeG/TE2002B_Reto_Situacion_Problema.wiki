@@ -42,18 +42,24 @@ Para nuestro videojuego, únicamente incluiremos movimientos de izquierda a dere
 
 #### delay_1s
 
-A continuación se muestran la sub_rutina **delay_1s** que nos permitirá disminuir la velocidad en la que se leen los datos del acelerómetro: 
+A continuación se muestran la sub-rutina **delay_1s** que nos permitirá disminuir la velocidad en la que se leen los datos del acelerómetro: 
 
 ![image](https://user-images.githubusercontent.com/128020246/225745345-0194a204-9a19-4d83-8703-3c4a78912990.png)
 
 #### Salida0
 
+Tal como podemos observar en el la sección **loop**, cuando se cumple alguna de las condiciones se llama a la subrutina **Salida0** en donde mandará un dato "R" por puerto serial:
+
 ![image](https://user-images.githubusercontent.com/128020246/225745460-5c607d63-b301-42b9-9c56-fcde72cd33a5.png)
 
 #### Salida1
 
+Igual que en la salida 0, en esta subrutina se asigna el valor de "L" al registro **DatoSerial**. Este registro se mandará por el puerto serial:
+
 ![image](https://user-images.githubusercontent.com/128020246/225745491-9632a209-24ed-4994-9dfa-6628cf5d0532.png)
 
 #### tx_uart
+
+Por último, incluimos la sección de código de la subrutina **tx_uart**, la cual es la encargada de mandar los datos por el puerto serial:
 
 ![image](https://user-images.githubusercontent.com/128020246/225745946-5c2cb164-d01b-4f3c-97b4-071362673b36.png)
