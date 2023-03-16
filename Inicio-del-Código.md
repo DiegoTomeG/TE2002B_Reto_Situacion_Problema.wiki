@@ -175,4 +175,21 @@ El menú cero realizó dentro de draw() debido a que constantemente tiene que ev
 }
 </pre></body></html>
 
+## Pantalla de inicio
+En esta pantalla solo se muestra un gif, reproduce la música de entrada además de esperar a que se oprima cualquier tecla para continuar al video de transición del nivel 1.
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> screen0(){ <span style="color: #5E5E5E;">//Menu inicial</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0); <span style="color: #5E5E5E;">//Fondo en blanco</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(menu, 0, 0); 
+&nbsp;&nbsp;songMenu.play();&nbsp;<span style="color: #5E5E5E;">//Reproduccion sonido inicial</span>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (<span style="color: #D13B82;">keyPressed</span>) { <span style="color: #5E5E5E;">//Continuar al video de transferencia 1 con cualquier tecla</span>
+&nbsp;&nbsp;&nbsp;&nbsp;songMenu.pause();
+&nbsp;&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;1;&nbsp;<span style="color: #5E5E5E;">//Seleccion de menu</span>
+&nbsp;&nbsp;}
+}
+</pre></body></html>
+
+<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225741274-6a329399-a7eb-43f3-9c41-1d0ab5a8adf2.png">
+
 
