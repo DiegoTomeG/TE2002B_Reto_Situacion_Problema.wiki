@@ -205,23 +205,43 @@ Como este nivel tendrá el choque contra el robot, tendremos que poner un sistem
 
 ## Puntuación
 
+Para la puntuación, se va a hacer un int de score para poder hacer el conteo de saltos correctamente.
 <html><body><pre>
-&nbsp;&nbsp;<span style="color: #656565;">// Aumentar la velocidad del robot</span>
-&nbsp;&nbsp;robotSpeed&nbsp;+=&nbsp;0.009;
-&nbsp;&nbsp;
+<span style="color: #E7671C;">int</span> score = 0; <span style="color: #656565;">// Puntuaci&#243;n</span>
+
+</pre></body></html>
+
+Ahora tendríamos que también vamos a mostrar el contador de saltos con la fuente pixeleada que ya teníamos declarada antes y la usamos para ponerle el texto al score y mostrarlo en la pantalla del juego. Por último crearemos un condicional en el que el puntaje máximo sea de 3 puntos para el score entonces con el no Loop el juego parara cuando se llegue al score máximo de 3.
+
+<img width="100" alt="Captura de pantalla 2023-03-16 a la(s) 15 22 33" src="https://user-images.githubusercontent.com/118226099/225755699-a4e8a507-2bae-4c4a-b053-fcfa9de1d1f2.png">
+
+
+<html><body><pre>
 &nbsp;&nbsp;<span style="color: #656565;">// Mostrar el contador de saltos del alien con la fuente pixeleada</span>
 &nbsp;&nbsp;<span style="color: #006698;">fill</span>(#7CE8E7);
 &nbsp;&nbsp;<span style="color: #006698;">textFont</span>(pixelFont); <span style="color: #656565;">//Llamar a la fuente pixeleada y usarla para el texto</span>
 &nbsp;&nbsp;<span style="color: #006698;">textSize</span>(35);
 &nbsp;&nbsp;<span style="color: #006698;">text</span>(<span style="color: #738A63;">&quot;Score: &quot;</span> + score, 5, 33);
 &nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #656565;">// Cuando el puntaje llegue a 21 se va a detener el loop del juego</span>
-&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (score == 20) {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #656565;">// Cuando el puntaje llegue a 3 se va a detener el loop del juego</span>
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (score == 3) {
 &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">noLoop</span>();
 &nbsp;&nbsp;}
 }
 
 </pre></body></html>
+
+Finalmente este contador de score será puesto en la función de moveAlien en la parte del brinco donde se pondrá score++ para hacer el conteo de saltos al robot del alíen.
+
+<html><body><pre>
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (<span style="color: #DB4D7A;">keyPressed</span> &amp;&amp; <span style="color: #DB4D7A;">key</span> == <span style="color: #738A63;">&apos; &apos;</span> &amp;&amp; !isJumping) {
+&nbsp;&nbsp;&nbsp;&nbsp;alienVelocity&nbsp;=&nbsp;-13;&nbsp;<span style="color: #656565;">// Hacer que el alien salte</span>
+&nbsp;&nbsp;&nbsp;&nbsp;isJumping&nbsp;=&nbsp;<span style="color: #30987F;">true</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;score++;&nbsp;<span style="color: #656565;">// Aumentar el contador de saltos del alien</span>
+&nbsp;&nbsp;}
+
+</pre></body></html>
+
 
 
 
