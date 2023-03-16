@@ -111,8 +111,7 @@ Dentro de la función showScoreL1() solo se presentan los datos guardados dentro
 }
 </pre></body></html>
 
-
-<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225737558-b815daa0-cbb3-4eef-98b5-de02a351cfdc.png">
+<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225744521-88fa7b7e-4872-456f-96ef-4b5cbbfbeed0.png">
 
 <img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225744079-af1e84a6-08f7-473c-8b41-e884cc11a8eb.png">
 
