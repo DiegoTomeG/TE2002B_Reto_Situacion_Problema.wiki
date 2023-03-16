@@ -17,3 +17,26 @@ La pantalla comienza con el personaje posicionado en las coordenadas (0,0) y un 
 &nbsp;&nbsp;}
 }
 </pre></body></html>
+
+## Movimiento del personaje
+<html><body><pre>
+<span style="color: #B813C0;">void</span> screen2(){
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0);
+&nbsp;&nbsp;songL1.play();
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(insectoF, 0, 0, 988,628);
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(insecto, insectoX, insectoY, 150, 150);
+&nbsp;&nbsp;moveInsecto();
+&nbsp;&nbsp;showScoreL1();
+&nbsp;&nbsp;<span style="color: #00B080;">if</span>(scoreL1 &gt;= 5){
+&nbsp;&nbsp;&nbsp;songL1.pause();
+&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;3;
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
+## Relacion con el puerto serial
+
+## Puntos aleatorios
+
+## Puntuacion
