@@ -66,6 +66,13 @@ Tras realizar la conexión entre componentes de nuestro Top_level, procedemos a 
 
 ### Generación de bitstream
 
+Una vez listo nuestro alambrado entre componentes en la entidad Top_level y, después de haber visualizado nuestro esquemático para corroborar que nuestro código haya sido descrito apropiadamente, procedemos a generar nuestro bitstream para posteriormente realizar la programación de nuestro programa. Para ello, debemos realizar la declaración de pines para cada una de las entradas y salidas de nuestro programa: 
+
+
+![image](https://user-images.githubusercontent.com/128020246/225766806-1a6527ec-8040-47a1-98be-c9a82bf23e4a.png)
+
+
+
 
 
 ### Programación de FPGA
