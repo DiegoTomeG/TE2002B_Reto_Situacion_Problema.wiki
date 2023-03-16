@@ -3,4 +3,4 @@ Para el tercer nivel de nuestro juego el usuario tendrá que manipular a un terc
 
 ## Comienzo del código
 
-##
+## Movimiento del personaje
