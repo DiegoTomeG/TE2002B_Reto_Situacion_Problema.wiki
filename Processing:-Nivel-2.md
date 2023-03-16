@@ -76,6 +76,33 @@ nawowiacnoiwa
 
 ## Movimiento del personaje
 
+dwnoiqndandoiwanfipawfaw
+fwanoanifiawnfipwaonv
+wavbobaiovnwaniovinwapvnwa
+vwanoivwainvoinwovanoaniv
+
+<html><body><pre>
+<span style="color: #30987F;">void</span> <span style="color: #006698;"><b>draw</b></span>() {  
+&nbsp;&nbsp;<span style="color: #006698;">background</span>(0);
+&nbsp;&nbsp;<span style="color: #656565;">//Imagen del gif para cargarla al fondo</span>
+&nbsp;&nbsp;<span style="color: #006698;">image</span>(background, 0, 0, 1030,650);
+&nbsp;&nbsp;
+&nbsp;&nbsp;<span style="color: #656565;">// Dibujar el suelo</span>
+&nbsp;&nbsp;<span style="color: #006698;">fill</span>(#6F376F);
+&nbsp;&nbsp;<span style="color: #006698;">rect</span>(0,550,1000,225);  <span style="color: #656565;">//1.coodenada en x,  2.coordenada en Y, 3.largo, 4.alto de la figura </span>
+&nbsp;&nbsp;drawAlien();&nbsp;
+&nbsp;&nbsp;moveAlien();&nbsp;
+&nbsp;&nbsp;drawRobot();
+&nbsp;&nbsp;moveRobot();&nbsp;
+&nbsp;&nbsp;
+
+</pre></body></html>
+
+wqenfeowqnfpowqfmnwpoqfmwqopmfqw
+fweofbewoqifneqoiofneqionwfeoiwqf
+qwfbwoqbnfioqnviowqnvionwqnivoieqinvq
+vqnewoqbvcoiqwnviwqoifnqiownfoqwnfowiqnfpwq
+
 <html><body><pre>
 <span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
 <span style="color: #30987F;">void</span> drawAlien() {
