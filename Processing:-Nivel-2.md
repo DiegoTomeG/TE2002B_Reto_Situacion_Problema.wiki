@@ -41,7 +41,7 @@ AudioPlayer&nbsp;song,&nbsp;explote;&nbsp;
 </pre></body></html>
 
 
-A continuación en el void setup será donde pondremos nuestro tamaño de la pantalla y también definiremos la gravedad del juego, al igual que se definen y crean las variables para poder añadir los gifs para los personajes y fondos; al igual que cargamos los archivos de audio con la variable "minim" y por último creamos la variable "PixelFont" para utilizar esta variable cargándola con el archivo descargado, esta fuente se ocupa ya que el diseño del juego es en pixelart y quisimos darle más diseño al juego.
+A continuación en el void setup será donde pondremos nuestro tamaño de la pantalla y también definiremos la gravedad del juego, al igual que se definen y crean las variables para poder añadir los gifs para los personajes y fondos; al igual que cargamos los archivos de audio con la variable "minim" y por último creamos la variable "PixelFont" para utilizar esta variable cargándola con el archivo descargado, esta fuente se ocupa ya que el diseño del juego es en pixelart y quisimos darle más diseño al juego. 
 
 <html><body><pre>
 <span style="color: #30987F;">void</span> <span style="color: #006698;"><b>setup</b></span>() {
@@ -96,7 +96,7 @@ En esta parte del código creamos la función de draw para poder dibujar el fond
 
 </pre></body></html>
 
-Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda.
+Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda. También hacemos la función para las características del robot que es donde pondremos la imagen y también las dimensiones en X y Y, para darle más tamaño al robot y sea coherente con el tamaño del alíen, tendremos la función de movimiento del robot donde solo se pondrá su velocidad para el eje X ya que se mantendrá constantemente en movimiento para el eje X pero en el sentido de los negativos ya que va hacia el alíen, por eso un signo menos en la declaración. Y como último crearemos un ciclo if para que cuando el robot salga de la pantalla del lado izquierdo en eje X negativo, se colocará en el eje X de los positivos para que pueda ir reapareciendo cada vez que salga de la pantalla.
 
 <html><body><pre>
 <span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
