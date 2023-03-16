@@ -101,7 +101,7 @@ movePoint() es el encargado de definir los puntos aleatorios dentro del eje Y si
 ## Puntuación
 Dentro de la función showScoreL1() solo se presentan los datos guardados dentro de la variable scoreL1 y LetraNew además de ello se le añade el tipo de fuente pixelFont que pertenece a una tipografía dentro de los archivos del juego.
 
-<img width="100" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225745678-7a4a65f0-e0ff-4a00-9284-7c329898009a.png">
+<img width="300" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225745678-7a4a65f0-e0ff-4a00-9284-7c329898009a.png">
 
 
 <html><body><pre>
