@@ -76,7 +76,8 @@ A continuación en el void setup será donde pondremos nuestro tamaño de la pan
 
 ## Movimiento del personaje
 
-Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda.
+En esta parte del código creamos la función de draw para poder dibujar el fondo correctamente, al igual que dibujamos el suelo de nuestro juego que es un rectángulo; finalmente mandamos a llamar a las demás funciones para poderlas ejecutar correctamente dentro de la funcionalidad del código.
+
 
 <html><body><pre>
 <span style="color: #30987F;">void</span> <span style="color: #006698;"><b>draw</b></span>() {  
@@ -95,10 +96,7 @@ Para el movimiento del personaje consiste en que cuando presionemos la tecla de 
 
 </pre></body></html>
 
-wqenfeowqnfpowqfmnwpoqfmwqopmfqw
-fweofbewoqifneqoiofneqionwfeoiwqf
-qwfbwoqbnfioqnviowqnvionwqnivoieqinvq
-vqnewoqbvcoiqwnviwqoifnqiownfoqwnfowiqnfpwq
+Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda.
 
 <html><body><pre>
 <span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
