@@ -109,7 +109,7 @@ Dentro de la función showScoreL1() solo se presentan los datos guardados dentro
 
 </pre></body></html>
 
-![image](https://user-images.githubusercontent.com/94876975/225737558-b815daa0-cbb3-4eef-98b5-de02a351cfdc.png)
+![image](width = "600" src="https://user-images.githubusercontent.com/94876975/225737558-b815daa0-cbb3-4eef-98b5-de02a351cfdc.png")
 
 
 
