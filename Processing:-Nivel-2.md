@@ -196,6 +196,5 @@ vqnewoqbvcoiqwnviwqoifnqiownfoqwnfowiqnfpwq
 
 
 
-<img width="523" alt="Captura de pantalla 2023-03-16 a la(s) 12 46 42" src="https://user-images.githubusercontent.com/118226099/225722587-46c57337-6c64-4549-809c-2861486df200.png">
 
 
