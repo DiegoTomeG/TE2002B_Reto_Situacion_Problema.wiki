@@ -39,18 +39,27 @@ Una vez creado nuestro proyecto, agregaremos los elementos de las actividades pr
 
 #### Entity
 
-
-
 ![image](https://user-images.githubusercontent.com/128020246/225759500-5962df0b-8269-45b3-a333-2191757fc697.png)
 
-#### Componentes
+#### Declaración de signals
+
+Tal como hemos mencionado, nuestro archivo Top_level es el encargado de reunir y alambrar cada uno de los componentes que permitirán el funcionamiento de nuestro programa en Vivado, es por ello, que dentro de la _architecture_ utilizaremos signals que nos permitirán enlazar o alambrar los componentes entre sí: 
+
+![image](https://user-images.githubusercontent.com/128020246/225762159-a788136b-634a-4c2f-9a66-73589c84a3e5.png)
+
 
 #### Alambrado de componentes (Port Map)
+
+Posteriormente, utilizando las signals que declaramos previamente, declaramos cada uno de los componentes de nuestro Top_level y procedemos a enlazar:
+
+![image](https://user-images.githubusercontent.com/128020246/225763337-7262b5b6-b653-4f2d-940d-fef93678831d.png)
+
  
 
 **NOTA:** Se incluyen una carpeta ZIP con todos los códigos del proyecto, en la sección _<> Code_ del proyecto. 
 
 ### Esquemático
+
 
 ### Generación de bitstream
 
