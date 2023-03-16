@@ -7,6 +7,18 @@ Una vez listo nuestro archivo psm (código en ensamblador), realizamos el proced
 
 
 **NOTA:** Es importante mencionar que no es esencial que nuestro archivo psm tenga dicho nombre, pero eventualmente será necesario para realizar el alambrado correspondiente entre componentes en vivado. 
+
+* Una vez listo nuestro psm, usaremos la aplicación **kcpsm6** y el archivo **ROM_form** proporcionados por nuestro profesor para generar nuestro archivo.
+
+![image](https://user-images.githubusercontent.com/128020246/225750777-33df9425-9b01-4583-9173-30e1998ffef5.png)
+
+* Abriremos la aplicación **kcpsm6** y escribimos el nombre de nuestro archivo:
+
+![image](https://user-images.githubusercontent.com/128020246/225754059-2363c461-0e0a-480f-bf99-f0a7b79e6763.png)
+ 
+En caso de existir errores de sintaxis, la aplicación nos avisará antes de poder generar el archivo .vhd
+**NOTA:** Es importante que la aplicación **kcpsm6** y el archivo **ROM_form** estén en la misma ubicación que nuestro archivo psm. 
+
 ### Código VHDL
 
 ### Top_level
