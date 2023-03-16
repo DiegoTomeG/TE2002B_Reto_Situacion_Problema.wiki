@@ -52,13 +52,15 @@ A continuación se muestran la sub-rutina **delay_1s** que nos permitirá dismin
 
 Tal como podemos observar en el la sección **loop**, cuando se cumple alguna de las condiciones se llama a la subrutina **Salida0** en donde mandará un dato "R" por puerto serial:
 
-![image](https://user-images.githubusercontent.com/128020246/225745460-5c607d63-b301-42b9-9c56-fcde72cd33a5.png)
+![image](https://user-images.githubusercontent.com/128020246/225769543-ec974d31-1495-46c4-ad6a-4c50359b37c5.png)
+
 
 ### Salida1
 
 Igual que en la salida 0, en esta subrutina se asigna el valor de "L" al registro **DatoSerial**. Este registro se mandará por el puerto serial:
 
-![image](https://user-images.githubusercontent.com/128020246/225745491-9632a209-24ed-4994-9dfa-6628cf5d0532.png)
+![image](https://user-images.githubusercontent.com/128020246/225769576-855618c6-bb53-41b6-a967-71f92ebca93d.png)
+
 
 ## tx_uart
 
