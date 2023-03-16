@@ -54,14 +54,18 @@ Posteriormente, utilizando las signals que declaramos previamente, declaramos ca
 
 ![image](https://user-images.githubusercontent.com/128020246/225763337-7262b5b6-b653-4f2d-940d-fef93678831d.png)
 
- 
-
 **NOTA:** Se incluyen una carpeta ZIP con todos los códigos del proyecto, en la sección _<> Code_ del proyecto. 
 
 ### Esquemático
 
+Tras realizar la conexión entre componentes de nuestro Top_level, procedemos a generar nuestro esquemático con el objetivo de visualizar con mayor claridad el alambrado previamente elaborado: 
+
+![image](https://user-images.githubusercontent.com/128020246/225764552-b5c4f997-adea-4a3b-9bd1-58a735bc5eb7.png)
+
 
 ### Generación de bitstream
+
+
 
 ### Programación de FPGA
 
