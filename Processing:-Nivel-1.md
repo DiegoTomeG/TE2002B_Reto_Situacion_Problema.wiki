@@ -4,7 +4,7 @@ El desarrollo del nivel 1 consiste en el que el personaje principal (insecto) de
 ## Comienzo del código 
 La pantalla comienza con el personaje posicionado en las coordenadas (0,0) y un score (scoreL1) de 0, Además de ello se llaman las funciones moveInsecto() que determina el movimiento del personaje y a showScoreL1() mostrando las puntuaciones iniciales así como el valor en tiempo real del acelerómetro.
 
-<img width="100" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225738411-3e8de1bc-68c4-445a-82b2-16b2f75bf864.gif">
+<img width="150" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225738411-3e8de1bc-68c4-445a-82b2-16b2f75bf864.gif">
 
 
 
@@ -68,7 +68,8 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 ## Puntos aleatorios
 Los métodos drawPoint() y movePoint() se llaman en la selección de pantalla dentro del draw().
-<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225743524-982bba10-f59b-4a28-841a-a21359b4863a.gif">
+
+<img width="150" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225743524-982bba10-f59b-4a28-841a-a21359b4863a.gif">
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> drawPoint(){
