@@ -31,7 +31,7 @@ Declaramos los registros para realizar la lectura del acelerómetro:
 ![image](https://user-images.githubusercontent.com/128020246/225721782-c0cf41b6-9110-46f6-8c07-fee55da25e71.png)
 
 
-### Inicio del programa
+## Inicio del programa
 
 **Loop**
 Iniciamos nuestro programa llamando a la sub-rutina delay_1s con el objetivo de disminuir la velocidad con la que vamos realizando la lectura de los datos del acelerómetro.
