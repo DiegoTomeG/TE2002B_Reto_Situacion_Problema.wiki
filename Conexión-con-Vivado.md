@@ -17,7 +17,13 @@ Una vez listo nuestro archivo psm (código en ensamblador), realizamos el proced
 ![image](https://user-images.githubusercontent.com/128020246/225754059-2363c461-0e0a-480f-bf99-f0a7b79e6763.png)
  
 En caso de existir errores de sintaxis, la aplicación nos avisará antes de poder generar el archivo .vhd
+
 **NOTA:** Es importante que la aplicación **kcpsm6** y el archivo **ROM_form** estén en la misma ubicación que nuestro archivo psm. 
+
+* Después de realizar cada uno de los pasos previamente descritos, habremos generado nuestro archivo .vhd:
+
+![image](https://user-images.githubusercontent.com/128020246/225754818-b903799a-d73b-4d46-8781-a3ce068d8242.png)
+
 
 ### Código VHDL
 
