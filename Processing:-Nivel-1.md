@@ -40,7 +40,6 @@ El movimiento del personaje consiste en que cuando se opriman las teclas arriba 
 &nbsp;&nbsp;}
 }
 </pre></body></html>
-</pre></body></html>
 
 
 ## Relacion con el puerto serial
