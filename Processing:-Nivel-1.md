@@ -68,6 +68,7 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 ## Puntos aleatorios
 Los métodos drawPoint() y movePoint() se llaman en la selección de pantalla dentro del draw().
+<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225743524-982bba10-f59b-4a28-841a-a21359b4863a.gif">
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> drawPoint(){
