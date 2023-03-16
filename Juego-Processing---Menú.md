@@ -75,66 +75,70 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #B813C0;">false</span>, moveBulletL 
 ## Carga de archivos
 Dentro del setup se relacionaron los archivos del juego con las variables definidas para así ser ocupadas en el desarrollo del mismo.
 
-void setup() {
-  MiPuerto = new Serial(this, "COM13", 115200);
-  size(988, 628); //Tamaño de la pantalla
-  //Menu
-  menu = new Gif(this, "menu.gif"); //Imagen de inicio del menu
-  menu.loop();//Comienza la ejecucion del gif
-  //Musica
-  minim0 = new Minim(this); 
-  songMenu = minim0.loadFile("songMenu.mp3"); //Cancion de inicio 
-  minim1 = new Minim(this);
-  songL1 = minim1.loadFile("songL1.mp3"); // Cancion del nivel 1
-  minim2 = new Minim(this);
-  songL2 = minim2.loadFile("songL2.mp3"); //Canciones del nivel 2
-  exploteL2 = minim2.loadFile("explosion.mp3");
-  minim3 = new Minim(this);
-  songL3 = minim3.loadFile("songL3.mp3"); //Canciones del nivel 3
-  exploteL3 = minim3.loadFile("explosion.mp3");
-  //Seleccion de menu
-  screen = 0; //Por default selecciona la pantalla de inicio
-  //Videos
-  movie = new Movie(this, "Level1.mp4"); //Video de transicion al nivel 1
-  movie2 = new Movie(this, "Level2.mp4"); //Video de transicion al nivel 2
-  movie3 = new Movie(this, "Level3.mp4"); //Video de transicion al nivel 3
-  creditos = new Movie(this, "Creditos.mp4"); //Video de creditos finales
-  //Juego 1
-  insectoF = new Gif(this, "insectoF.gif"); ///Fondo del nivel 1
-  insectoF.loop(); //Comienza la ejecucion del gif
-  insecto = new Gif(this, "insecto.gif");//Personaje nivel 1
-  insecto.loop(); //Comienza la ejecucion del gif
-  point = new Gif(this, "point2.gif"); //Puntos a recolectar
-  point.loop(); //Comienza la ejecucion del gif
-  //Juego 2
-  gravity = 0.5; //Gravedad
-  background = new Gif(this, "fondo.gif"); //Fondo del nivel 2
-  background.loop(); //Comienza la ejecucion del gif
-  alien = new Gif(this, "alien.gif"); //Personaje del nivel 2
-  alien.loop();//Comienza la ejecucion del gif
-  robot = new Gif(this, "enemy.gif");//Enemigo del nivel 2
-  robot.loop();//Comienza la ejecucion del gif
-  alienJump = new Gif(this, "jumpy.gif"); //Personaje del nivel 2 saltando
-  alienJump.loop();//Comienza la ejecucion del gif
-  explosion = new Gif(this, "explosion.gif"); //Explosion de colision
-  explosion.loop();//Comienza la ejecucion del gif
-  //Juego 3
-  platform = loadImage("platform.png");  fondo = loadImage("fondoLvl3.png"); //Fondo del nivel 3
-  jumpR = loadImage("jump0.png");  jumpL = loadImage("jump1.png"); //Salto izquierda y derecha del personaje 3
-  fallR = loadImage("fall0.png");  fallL = loadImage("fall1.png"); //Caida de salto izquierda y derecha del personaje 3
-  disp = loadImage("disparo.png"); dQR = loadImage("dsr.png"); dQL = loadImage("dsl.png"); //Personaje disparando y balas
-  DQR = new Gif(this, "quietRight.gif"); DQR.loop(); //Personaje derecha parado
-  DQL = new Gif(this, "quietLeft.gif"); DQL.loop(); //Personaje izquierda parado
-  DWR = new Gif(this, "walksRight.gif"); DWR.loop(); //Personaje derecha caminando
-  DWL = new Gif(this, "walksLeft.gif");  DWL.loop(); //Personaje izquierda caminando
-  enemyAnimation = new Gif(this, "enemy3.gif"); enemyAnimation.loop(); //Enemigo nivel 2
-  ex = new Gif(this, "explosion.gif"); ex.loop(); //Explosion de colision
-  // Estilo de texto
-  pixelFont = createFont("PixelFont.ttf", 35); //Crear una variable para llamar al archivo de la fuente
+<html><body><pre>
+<span style="color: #B813C0;">void</span> <span style="color: #CE94F0;"><b>setup</b></span>() {
+&nbsp;&nbsp;MiPuerto&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Serial(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;COM13&quot;</span>, 115200);
+&nbsp;&nbsp;<span style="color: #CE94F0;">size</span>(988, 628); <span style="color: #5E5E5E;">//Tama&#241;o de la pantalla</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Menu</span>
+&nbsp;&nbsp;menu&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;menu.gif&quot;</span>); <span style="color: #5E5E5E;">//Imagen de inicio del menu</span>
+&nbsp;&nbsp;menu.<span style="color: #CE94F0;">loop</span>();<span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Musica</span>
+&nbsp;&nbsp;minim0&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Minim(<span style="color: #B813C0;">this</span>); 
+&nbsp;&nbsp;songMenu&nbsp;=&nbsp;minim0.loadFile(<span style="color: #008DAF;">&quot;songMenu.mp3&quot;</span>); <span style="color: #5E5E5E;">//Cancion de inicio </span>
+&nbsp;&nbsp;minim1&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Minim(<span style="color: #B813C0;">this</span>);
+&nbsp;&nbsp;songL1&nbsp;=&nbsp;minim1.loadFile(<span style="color: #008DAF;">&quot;songL1.mp3&quot;</span>); <span style="color: #5E5E5E;">// Cancion del nivel 1</span>
+&nbsp;&nbsp;minim2&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Minim(<span style="color: #B813C0;">this</span>);
+&nbsp;&nbsp;songL2&nbsp;=&nbsp;minim2.loadFile(<span style="color: #008DAF;">&quot;songL2.mp3&quot;</span>); <span style="color: #5E5E5E;">//Canciones del nivel 2</span>
+&nbsp;&nbsp;exploteL2&nbsp;=&nbsp;minim2.loadFile(<span style="color: #008DAF;">&quot;explosion.mp3&quot;</span>);
+&nbsp;&nbsp;minim3&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Minim(<span style="color: #B813C0;">this</span>);
+&nbsp;&nbsp;songL3&nbsp;=&nbsp;minim3.loadFile(<span style="color: #008DAF;">&quot;songL3.mp3&quot;</span>); <span style="color: #5E5E5E;">//Canciones del nivel 3</span>
+&nbsp;&nbsp;exploteL3&nbsp;=&nbsp;minim3.loadFile(<span style="color: #008DAF;">&quot;explosion.mp3&quot;</span>);
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Seleccion de menu</span>
+&nbsp;&nbsp;screen&nbsp;=&nbsp;0;&nbsp;<span style="color: #5E5E5E;">//Por default selecciona la pantalla de inicio</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Videos</span>
+&nbsp;&nbsp;movie&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Movie(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;Level1.mp4&quot;</span>); <span style="color: #5E5E5E;">//Video de transicion al nivel 1</span>
+&nbsp;&nbsp;movie2&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Movie(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;Level2.mp4&quot;</span>); <span style="color: #5E5E5E;">//Video de transicion al nivel 2</span>
+&nbsp;&nbsp;movie3&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Movie(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;Level3.mp4&quot;</span>); <span style="color: #5E5E5E;">//Video de transicion al nivel 3</span>
+&nbsp;&nbsp;creditos&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Movie(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;Creditos.mp4&quot;</span>); <span style="color: #5E5E5E;">//Video de creditos finales</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Juego 1</span>
+&nbsp;&nbsp;insectoF&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;insectoF.gif&quot;</span>); <span style="color: #5E5E5E;">///Fondo del nivel 1</span>
+&nbsp;&nbsp;insectoF.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;insecto&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;insecto.gif&quot;</span>);<span style="color: #5E5E5E;">//Personaje nivel 1</span>
+&nbsp;&nbsp;insecto.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;point&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;point2.gif&quot;</span>); <span style="color: #5E5E5E;">//Puntos a recolectar</span>
+&nbsp;&nbsp;point.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Juego 2</span>
+&nbsp;&nbsp;gravity&nbsp;=&nbsp;0.5;&nbsp;<span style="color: #5E5E5E;">//Gravedad</span>
+&nbsp;&nbsp;background&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;fondo.gif&quot;</span>); <span style="color: #5E5E5E;">//Fondo del nivel 2</span>
+&nbsp;&nbsp;background.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;alien&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;alien.gif&quot;</span>); <span style="color: #5E5E5E;">//Personaje del nivel 2</span>
+&nbsp;&nbsp;alien.<span style="color: #CE94F0;">loop</span>();<span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;robot&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;enemy.gif&quot;</span>);<span style="color: #5E5E5E;">//Enemigo del nivel 2</span>
+&nbsp;&nbsp;robot.<span style="color: #CE94F0;">loop</span>();<span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;alienJump&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;jumpy.gif&quot;</span>); <span style="color: #5E5E5E;">//Personaje del nivel 2 saltando</span>
+&nbsp;&nbsp;alienJump.<span style="color: #CE94F0;">loop</span>();<span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;explosion&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;explosion.gif&quot;</span>); <span style="color: #5E5E5E;">//Explosion de colision</span>
+&nbsp;&nbsp;explosion.<span style="color: #CE94F0;">loop</span>();<span style="color: #5E5E5E;">//Comienza la ejecucion del gif</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Juego 3</span>
+&nbsp;&nbsp;platform&nbsp;=&nbsp;<span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;platform.png&quot;</span>);  fondo = <span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;fondoLvl3.png&quot;</span>); <span style="color: #5E5E5E;">//Fondo del nivel 3</span>
+&nbsp;&nbsp;jumpR&nbsp;=&nbsp;<span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;jump0.png&quot;</span>);  jumpL = <span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;jump1.png&quot;</span>); <span style="color: #5E5E5E;">//Salto izquierda y derecha del personaje 3</span>
+&nbsp;&nbsp;fallR&nbsp;=&nbsp;<span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;fall0.png&quot;</span>);  fallL = <span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;fall1.png&quot;</span>); <span style="color: #5E5E5E;">//Caida de salto izquierda y derecha del personaje 3</span>
+&nbsp;&nbsp;disp&nbsp;=&nbsp;<span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;disparo.png&quot;</span>); dQR = <span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;dsr.png&quot;</span>); dQL = <span style="color: #CE94F0;">loadImage</span>(<span style="color: #008DAF;">&quot;dsl.png&quot;</span>); <span style="color: #5E5E5E;">//Personaje disparando y balas</span>
+&nbsp;&nbsp;DQR&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;quietRight.gif&quot;</span>); DQR.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Personaje derecha parado</span>
+&nbsp;&nbsp;DQL&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;quietLeft.gif&quot;</span>); DQL.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Personaje izquierda parado</span>
+&nbsp;&nbsp;DWR&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;walksRight.gif&quot;</span>); DWR.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Personaje derecha caminando</span>
+&nbsp;&nbsp;DWL&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;walksLeft.gif&quot;</span>);  DWL.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Personaje izquierda caminando</span>
+&nbsp;&nbsp;enemyAnimation&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;enemy3.gif&quot;</span>); enemyAnimation.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Enemigo nivel 2</span>
+&nbsp;&nbsp;ex&nbsp;=&nbsp;<span style="color: #B813C0;">new</span> Gif(<span style="color: #B813C0;">this</span>, <span style="color: #008DAF;">&quot;explosion.gif&quot;</span>); ex.<span style="color: #CE94F0;">loop</span>(); <span style="color: #5E5E5E;">//Explosion de colision</span>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">// Estilo de texto</span>
+&nbsp;&nbsp;pixelFont&nbsp;=&nbsp;<span style="color: #CE94F0;">createFont</span>(<span style="color: #008DAF;">&quot;PixelFont.ttf&quot;</span>, 35); <span style="color: #5E5E5E;">//Crear una variable para llamar al archivo de la fuente</span>
 }
+
+</pre></body></html>
 
 ## Menú se selección
 El menú cero realizó dentro de draw() debido a que constantemente tiene que evaluarse el estado de la pantalla presente, Se ocupa la función if para direccionar de manera más rápida la evaluación de screen.
+
 <html><body><pre>
 <span style="color: #B813C0;">void</span> <span style="color: #CE94F0;"><b>draw</b></span>() { <span style="color: #5E5E5E;">//Menu de niveles</span>
 &nbsp;&nbsp;<span style="color: #00B080;">if</span> (screen == 0) { <span style="color: #5E5E5E;">//Selecion menu</span>
