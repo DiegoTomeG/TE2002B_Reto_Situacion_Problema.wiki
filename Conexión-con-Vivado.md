@@ -25,7 +25,10 @@ En caso de existir errores de sintaxis, la aplicación nos avisará antes de pod
 ![image](https://user-images.githubusercontent.com/128020246/225754818-b903799a-d73b-4d46-8781-a3ce068d8242.png)
 
 
-### Código VHDL
+### Proyecto en VHDL
+
+Procedemos ahora a generar nuestro proyecto en vivado (VHDL), el cual nos permitirá realizar la comunicación serial entre el acelerómetro y nuestra computadora. Para ello, utilizamos los archivos que usamos para la _Actividad 5.1. Módulo UART_ y la _Actividad 5.2 Módulo SPI - ADXL 345_
+
 
 ### Top_level
 
