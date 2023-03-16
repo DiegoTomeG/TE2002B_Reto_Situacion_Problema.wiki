@@ -4,12 +4,12 @@ Como principal situación del juego fue el realizar un juego creado en el progra
 
 ## Especificaciones del reto
 
-* **Processing:**
+* **Processing:** Crear un juego que contenga imágenes, fondo, musica de fondo y tenga una jugabilidad adecuada, así como un sistema de puntaje, contará con dos jugadores o puede ser solo un juego pero que se pueda jugar tanto con la tarjeta Arty como con el teclado de la computadora.
 
-* **Vivado VHDL:**
+* **Vivado VHDL:** 
 
 * **PicoBlaze Lenguaje ensamblador:**
 
 * **Conexión serial:**
 
-* **Putty:**
+* **Putty:** Hacer la conexión serial con la ejecución de vivado para observar que se estan mostrando las posiciones de los ejes de la Arty correctamente cuando se hace el movimiento de esta continuamente.
