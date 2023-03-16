@@ -1,1 +1,2 @@
-.
+## Objetivo
+El desarrollo del nivel 1 consiste en el que el personaje principal debe recolectar 5 esferas de manera notoria para adquirir puntos la idea principal de este nivel es permitir al jugador comprender el funcionamiento del acelerómetro dentro de los controles el videojuego.
