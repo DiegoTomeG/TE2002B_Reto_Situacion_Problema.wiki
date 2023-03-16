@@ -1,6 +1,8 @@
 Para la creación del nivel 2, se busco que se tuviera una dificultad mayor a la del nivel 1 ya que conforme avancemos de nivel va a ser más difícil y también se va a tener una mayor jugabilidad. Por lo que para este nivel decidimos hacer un juego que tuvieras que ir saltando al enemigo y conforme avanzará el tiempo, el enemigo fuera más y más rápido, añadimos que se pudiera mover el personaje para que pudieras calcular mejor el salto y también la tecla "space bar" que funciona para realizar el salto. 
 
 ## Objetivo
+El desarrollo del nivel 2 consiste en que el personaje principal(alíen) tiene que ir esquivando a los robots que se le acercan, por lo que debe de ir saltando. Cada vez que el tiempo avance el robot va aumentar su velocidad, el nivel se pasa cuando saltes 5 veces al robot, de otra forma mueres si saltas mal y tocas al robot o si no logras saltar bien; con que el robot te toque pierdes completamente.
+
 
 
 ## Comienzo del código
