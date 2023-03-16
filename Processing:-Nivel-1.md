@@ -105,3 +105,9 @@ Dentro de la función showScoreL1() solo se presentan los datos guardados dentro
 }
 
 </pre></body></html>
+
+![image](https://user-images.githubusercontent.com/94876975/225737558-b815daa0-cbb3-4eef-98b5-de02a351cfdc.png)
+
+![image](https://user-images.githubusercontent.com/94876975/225737719-32f207c1-c8b2-422c-9742-f78274ba0723.png)
+
+
