@@ -27,10 +27,28 @@ En caso de existir errores de sintaxis, la aplicación nos avisará antes de pod
 
 ### Proyecto en VHDL
 
-Procedemos ahora a generar nuestro proyecto en vivado (VHDL), el cual nos permitirá realizar la comunicación serial entre el acelerómetro y nuestra computadora. Para ello, utilizamos los archivos que usamos para la _Actividad 5.1. Módulo UART_ y la _Actividad 5.2 Módulo SPI - ADXL 345_
+Procedemos ahora a generar nuestro proyecto en vivado (VHDL), el cual nos permitirá realizar la comunicación serial entre el acelerómetro y nuestra computadora. Para ello, utilizamos los archivos que usamos para la _Actividad 5.1. Módulo UART_ y la _Actividad 5.2 Módulo SPI - ADXL 345_.
 
+* Cuando creamos nuestro proyecto, es importante que seleccionemos la Arty como nuestra FPGA, pues más adelante realizaremos la programación de la tarjeta: 
+
+![image](https://user-images.githubusercontent.com/128020246/225757473-9c57961a-9ed3-4e3f-bdd9-5bf4052b315b.png)
 
 ### Top_level
+
+Una vez creado nuestro proyecto, agregaremos los elementos de las actividades previamente mencionadas. A continuación, mostraremos la entidad Top_level:
+
+#### Entity
+
+
+
+![image](https://user-images.githubusercontent.com/128020246/225759500-5962df0b-8269-45b3-a333-2191757fc697.png)
+
+#### Componentes
+
+#### Alambrado de componentes (Port Map)
+ 
+
+**NOTA:** Se incluyen una carpeta ZIP con todos los códigos del proyecto, en la sección _<> Code_ del proyecto. 
 
 ### Esquemático
 
