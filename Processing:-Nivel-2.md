@@ -100,6 +100,10 @@ En esta parte del código creamos la función de draw para poder dibujar el fond
 
 Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda. También hacemos la función para las características del robot que es donde pondremos la imagen y también las dimensiones en X y Y, para darle más tamaño al robot y sea coherente con el tamaño del alíen, tendremos la función de movimiento del robot donde solo se pondrá su velocidad para el eje X ya que se mantendrá constantemente en movimiento para el eje X pero en el sentido de los negativos ya que va hacia el alíen, por eso un signo menos en la declaración. Y como último crearemos un ciclo if para que cuando el robot salga de la pantalla del lado izquierdo en eje X negativo, se colocará en el eje X de los positivos para que pueda ir reapareciendo cada vez que salga de la pantalla.
 
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746746-44602ec5-fefb-4e77-a636-a2db8e89fcc3.gif">
+
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746808-8063b3dd-f2c0-4483-8602-959526e62e9f.gif">
+
 <html><body><pre>
 <span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
 <span style="color: #30987F;">void</span> drawAlien() {
