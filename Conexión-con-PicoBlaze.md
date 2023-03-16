@@ -54,6 +54,7 @@ Tal como podemos observar en el la sección **loop**, cuando se cumple alguna de
 
 ![image](https://user-images.githubusercontent.com/128020246/225769543-ec974d31-1495-46c4-ad6a-4c50359b37c5.png)
 
+En este caso, la salida (encendido de los leds) se le carga el valor binario de 00000001, lo que indica que uno de los leds se encenderá en esta posición. 
 
 ### Salida1
 
@@ -61,6 +62,7 @@ Igual que en la salida 0, en esta subrutina se asigna el valor de "L" al registr
 
 ![image](https://user-images.githubusercontent.com/128020246/225769576-855618c6-bb53-41b6-a967-71f92ebca93d.png)
 
+De igual forma, en este caso la salida (encendido de los leds) se le carga el valor binario de 00000010, lo que indica el encendido de un led en esta posición. 
 
 ## tx_uart
 
