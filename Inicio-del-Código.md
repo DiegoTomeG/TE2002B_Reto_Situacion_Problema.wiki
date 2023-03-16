@@ -190,6 +190,6 @@ En esta pantalla solo se muestra un gif, reproduce la música de entrada además
 }
 </pre></body></html>
 
-<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225741274-6a329399-a7eb-43f3-9c41-1d0ab5a8adf2.png">
+<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225743290-e280e7ac-417c-4068-86d4-72a7d8a692da.gif">
 
 
