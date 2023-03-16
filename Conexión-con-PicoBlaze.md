@@ -40,9 +40,20 @@ Para nuestro videojuego, únicamente incluiremos movimientos de izquierda a dere
 
 ![image](https://user-images.githubusercontent.com/128020246/225731420-c882cc40-26ab-4c91-ab6d-26cfb8ab7ac1.png)
 
+#### delay_1s
 
+A continuación se muestran la sub_rutina **delay_1s** que nos permitirá disminuir la velocidad en la que se leen los datos del acelerómetro: 
 
-![image](https://user-images.githubusercontent.com/128020246/225729315-2357714e-8343-4883-941f-6962ff9f1729.png)
+![image](https://user-images.githubusercontent.com/128020246/225745345-0194a204-9a19-4d83-8703-3c4a78912990.png)
 
+#### Salida0
 
-![image](https://user-images.githubusercontent.com/128020246/225729395-f49ce1a3-0817-49ed-91a9-ead030fe5d6f.png)
+![image](https://user-images.githubusercontent.com/128020246/225745460-5c607d63-b301-42b9-9c56-fcde72cd33a5.png)
+
+#### Salida1
+
+![image](https://user-images.githubusercontent.com/128020246/225745491-9632a209-24ed-4994-9dfa-6628cf5d0532.png)
+
+#### tx_uart
+
+![image](https://user-images.githubusercontent.com/128020246/225745946-5c2cb164-d01b-4f3c-97b4-071362673b36.png)
