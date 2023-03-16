@@ -9,7 +9,7 @@ El desarrollo del nivel 2 consiste en que el personaje principal(alíen) tiene q
 
 Al inicio del código podemos observar que primeramente hay que importar las librerías para el uso de gif, audios; así como también la creación de objetos para las imágenes de animación, de fondo, los GIFS que se requieren para cada personaje y los diferentes ints y float para todas las características y acciones que vamos a utilizar dentro de nuestro juego.
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746213-cc8abba7-4ce9-4173-a125-53bf2d4bffef.gif">
+<img width="280" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746213-cc8abba7-4ce9-4173-a125-53bf2d4bffef.gif">
 
 <img width="500" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225749767-03af67c7-192c-4d9a-8c01-ce2d6ee512a7.gif">
 
@@ -102,9 +102,9 @@ En esta parte del código creamos la función de draw para poder dibujar el fond
 
 Para el movimiento del personaje consiste en que cuando presionemos la tecla de la barra espaciadora el alíen pueda realizar el salto para pasar encima del robot reduciendo la velocidad del alíen para el salto y también modificando los valores de reducción en Y; al igual que cuando se pudiera detectar cuando el alíen ya estuviera en el suelo entonces la variable "isJumping" sería falso. Además de eso el acelerómetro controla la posición en el eje de las x incrementándolo cuando se mueve a la derecha o aumentándolo cuando se mueve a la izquierda. También hacemos la función para las características del robot que es donde pondremos la imagen y también las dimensiones en X y Y, para darle más tamaño al robot y sea coherente con el tamaño del alíen, tendremos la función de movimiento del robot donde solo se pondrá su velocidad para el eje X ya que se mantendrá constantemente en movimiento para el eje X pero en el sentido de los negativos ya que va hacia el alíen, por eso un signo menos en la declaración. Y como último crearemos un ciclo if para que cuando el robot salga de la pantalla del lado izquierdo en eje X negativo, se colocará en el eje X de los positivos para que pueda ir reapareciendo cada vez que salga de la pantalla.
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746746-44602ec5-fefb-4e77-a636-a2db8e89fcc3.gif">
+<img width="280" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746746-44602ec5-fefb-4e77-a636-a2db8e89fcc3.gif">
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746808-8063b3dd-f2c0-4483-8602-959526e62e9f.gif">
+<img width="290" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746808-8063b3dd-f2c0-4483-8602-959526e62e9f.gif">
 
 <html><body><pre>
 <span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
