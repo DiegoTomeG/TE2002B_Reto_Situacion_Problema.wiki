@@ -74,6 +74,7 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #B813C0;">false</span>, moveBulletL 
 
 ## Carga de archivos
 Dentro del setup se relacionaron los archivos del juego con las variables definidas para así ser ocupadas en el desarrollo del mismo.
+
 void setup() {
   MiPuerto = new Serial(this, "COM13", 115200);
   size(988, 628); //Tamaño de la pantalla
