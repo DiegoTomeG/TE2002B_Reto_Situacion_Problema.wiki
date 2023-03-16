@@ -9,6 +9,6 @@ Para la creación del nivel 2, se busco que se tuviera una dificultad mayor a la
 
 ## Relación con el puerto serial
 
-##Sistema de colisión
+## Sistema de colisión
 
-##Puntuación
+## Puntuación
