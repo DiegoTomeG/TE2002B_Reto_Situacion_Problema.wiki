@@ -4,3 +4,7 @@ Para la creación del nivel 2, se busco que se tuviera una dificultad mayor a la
 
 
 ## Comienzo del código
+
+## Movimiento del personaje
+
+## Relación con el puerto serial
