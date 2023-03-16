@@ -64,3 +64,14 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 ## Puntos aleatorios
 
 ## Puntuacion
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> showScoreL1() {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #5E5E5E;">// Mostrar el contador enemigos eliminados con la fuente pixeleada</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">fill</span>(#7CE8E7);
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">textFont</span>(pixelFont); <span style="color: #5E5E5E;">//Llamar a la fuente pixeleada y usarla para el texto</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">textSize</span>(35);
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">text</span>(<span style="color: #008DAF;">&quot;Score: &quot;</span> + scoreL1 + <span style="color: #008DAF;">&quot; Letra new: &quot;</span>+ LetraNew, 5, 33);
+}
+
+</pre></body></html>
