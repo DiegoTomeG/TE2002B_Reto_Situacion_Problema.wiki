@@ -20,7 +20,12 @@ Por último, declararemos el puerto de salida que será el puerto por el que se 
 
 ![image](https://user-images.githubusercontent.com/128020246/225720066-7934d93c-320d-4497-ac9d-1637179304a7.png)
 
+### Declaración de registros
 
+Declaramos los registros que usaremos para la comunicación serial: 
 
+![image](https://user-images.githubusercontent.com/128020246/225721097-323c209e-43f9-48f6-9cbc-10f01aaced91.png)
+
+Declaramos los registros para realizar la lectura del acelerómetro: 
 
 
