@@ -1,6 +1,7 @@
 ## Objetivo
 El desarrollo del nivel 1 consiste en el que el personaje principal (insecto) debe recolectar 5 esferas de manera aleatoria para adquirir puntos la idea principal de este nivel es permitir al jugador comprender el funcionamiento del acelerómetro dentro de los controles el videojuego.
-## Comienzo del codigo
+
+## Comienzo del código 
 La pantalla comienza con el personaje posicionado en las coordenadas (0,0) y un score (scoreL1) de 0, Además de ello se llaman las funciones moveInsecto() que determina el movimiento del personaje y a showScoreL1() mostrando las puntuaciones iniciales así como el valor en tiempo real del acelerómetro.
 
 <html><body><pre>
@@ -42,7 +43,7 @@ El movimiento del personaje consiste en que cuando se opriman las teclas arriba 
 </pre></body></html>
 
 
-## Relacion con el puerto serial
+## Relación con el puerto serial
 Para la lectura del puerto serial se necesita la librería processing.serial.*  de la cual es necesario crear un objeto del tipo serial que en este caso fue llamado “MiPuerto”; dentro del setup() se agregan las características correspondientes al nombre del puerto y la velocidad de transmisión. 
 
 <html><body><pre>
@@ -63,7 +64,8 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 ## Puntos aleatorios
 
-## Puntuacion
+## Puntuación
+Dentro de la función showScoreL1() solo se presentan los datos guardados dentro de la variable scoreL1 y LetraNew además de ello se le añade el tipo de fuente pixelFont que pertenece a una tipografía dentro de los archivos del juego.
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> showScoreL1() {
