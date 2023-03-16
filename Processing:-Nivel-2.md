@@ -8,3 +8,7 @@ Para la creación del nivel 2, se busco que se tuviera una dificultad mayor a la
 ## Movimiento del personaje
 
 ## Relación con el puerto serial
+
+##Sistema de colisión
+
+##Puntuación
