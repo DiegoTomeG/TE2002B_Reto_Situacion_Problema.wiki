@@ -14,7 +14,7 @@ Una vez listo nuestro archivo psm (código en ensamblador), realizamos el proced
 
 * Abriremos la aplicación **kcpsm6** y escribimos el nombre de nuestro archivo:
 
-<img width="600" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225754059-2363c461-0e0a-480f-bf99-f0a7b79e6763.png>
+<img width="800" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225754059-2363c461-0e0a-480f-bf99-f0a7b79e6763.png>
 
 En caso de existir errores de sintaxis, la aplicación nos avisará antes de poder generar el archivo .vhd
 
