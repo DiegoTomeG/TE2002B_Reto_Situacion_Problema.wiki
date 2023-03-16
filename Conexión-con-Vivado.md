@@ -14,7 +14,7 @@ Una vez listo nuestro archivo psm (código en ensamblador), realizamos el proced
 
 * Abriremos la aplicación **kcpsm6** y escribimos el nombre de nuestro archivo:
 
-<img width="800" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225754059-2363c461-0e0a-480f-bf99-f0a7b79e6763.png>
+<img width="700" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225754059-2363c461-0e0a-480f-bf99-f0a7b79e6763.png>
 
 En caso de existir errores de sintaxis, la aplicación nos avisará antes de poder generar el archivo .vhd
 
@@ -31,7 +31,8 @@ Procedemos ahora a generar nuestro proyecto en vivado (VHDL), el cual nos permit
 
 * Cuando creamos nuestro proyecto, es importante que seleccionemos la Arty como nuestra FPGA, pues más adelante realizaremos la programación de la tarjeta: 
 
-![image](https://user-images.githubusercontent.com/128020246/225757473-9c57961a-9ed3-4e3f-bdd9-5bf4052b315b.png)
+
+<img width="700" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225757473-9c57961a-9ed3-4e3f-bdd9-5bf4052b315b.png>
 
 ### Top_level
 
