@@ -7,6 +7,8 @@ El desarrollo del nivel 2 consiste en que el personaje principal(alíen) tiene q
 
 ## Comienzo del código
 
+<img width="150" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746213-cc8abba7-4ce9-4173-a125-53bf2d4bffef.gif">
+
 Al inicio del código podemos observar que primeramente hay que importar las librerías para el uso de gif, audios; así como también la creación de objetos para las imágenes de animación, de fondo, los GIFS que se requieren para cada personaje y los diferentes ints y float para todas las características y acciones que vamos a utilizar dentro de nuestro juego.
 
 <html><body><pre>
