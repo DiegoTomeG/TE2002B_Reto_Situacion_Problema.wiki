@@ -104,7 +104,7 @@ Para el movimiento del personaje consiste en que cuando presionemos la tecla de 
 
 <img width="280" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746746-44602ec5-fefb-4e77-a636-a2db8e89fcc3.gif">
 
-<img width="290" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746808-8063b3dd-f2c0-4483-8602-959526e62e9f.gif">
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225746808-8063b3dd-f2c0-4483-8602-959526e62e9f.gif">
 
 <html><body><pre>
 <span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
