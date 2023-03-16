@@ -37,10 +37,132 @@ AudioPlayer&nbsp;song,&nbsp;explote;&nbsp;
 </pre></body></html>
 
 
+jhadoianfoanfoenfoianeioanvionbsvioenvioanvioeanvoieanve
+vnenoaivnioeanveaoienvoianveaoiv
+vneanovieainvoieanivnioeainvieoanva
+nawowiacnoiwa
+
+
+<html><body><pre>
+<span style="color: #30987F;">void</span> <span style="color: #006698;"><b>setup</b></span>() {
+&nbsp;&nbsp;<span style="color: #006698;">size</span>(988,628); <span style="color: #656565;">//Tama&#241;o de la pantallas</span>
+&nbsp;&nbsp;gravity&nbsp;=&nbsp;0.5;&nbsp;<span style="color: #656565;">//gravedad del juego</span>
+&nbsp;&nbsp;
+&nbsp;&nbsp;<span style="color: #656565;">//Se cargan los gifs desde la carpeta</span>
+&nbsp;&nbsp;background&nbsp;=&nbsp;<span style="color: #30987F;">new</span> Gif(<span style="color: #30987F;">this</span>, <span style="color: #738A63;">&quot;fondo.gif&quot;</span>);
+&nbsp;&nbsp;background.<span style="color: #006698;">loop</span>();
+&nbsp;&nbsp;alien&nbsp;=&nbsp;<span style="color: #30987F;">new</span> Gif(<span style="color: #30987F;">this</span>, <span style="color: #738A63;">&quot;alien.gif&quot;</span>);
+&nbsp;&nbsp;alien.<span style="color: #006698;">loop</span>();
+&nbsp;&nbsp;robot&nbsp;=&nbsp;<span style="color: #30987F;">new</span> Gif(<span style="color: #30987F;">this</span>, <span style="color: #738A63;">&quot;enemy.gif&quot;</span>);
+&nbsp;&nbsp;robot.<span style="color: #006698;">loop</span>();
+&nbsp;&nbsp;alienJump&nbsp;=&nbsp;<span style="color: #30987F;">new</span> Gif(<span style="color: #30987F;">this</span>, <span style="color: #738A63;">&quot;jumpy.gif&quot;</span>);
+&nbsp;&nbsp;alienJump.<span style="color: #006698;">loop</span>();
+&nbsp;&nbsp;explosion&nbsp;=&nbsp;<span style="color: #30987F;">new</span> Gif(<span style="color: #30987F;">this</span>, <span style="color: #738A63;">&quot;explosion.gif&quot;</span>);
+&nbsp;&nbsp;explosion.<span style="color: #006698;">loop</span>();
+&nbsp;&nbsp;
+&nbsp;&nbsp;<span style="color: #656565;">//Cargamos los archivos de sonido</span>
+&nbsp;&nbsp;minim&nbsp;=&nbsp;<span style="color: #30987F;">new</span> Minim(<span style="color: #30987F;">this</span>);
+&nbsp;&nbsp;song&nbsp;=&nbsp;minim.loadFile(<span style="color: #738A63;">&quot;cancion.mp3&quot;</span>);
+&nbsp;&nbsp;explote&nbsp;=&nbsp;minim.loadFile(<span style="color: #738A63;">&quot;explosion.mp3&quot;</span>);
+&nbsp;&nbsp;song.play();&nbsp;<span style="color: #656565;">//reproducimos la canci&#243;n</span>
+&nbsp;&nbsp;
+&nbsp;&nbsp;
+&nbsp;&nbsp;<span style="color: #656565;">//Crear una variable para llamar al archivo de la fuente</span>
+&nbsp;&nbsp;pixelFont&nbsp;=&nbsp;<span style="color: #006698;">createFont</span>(<span style="color: #738A63;">&quot;PixelFont.ttf&quot;</span>, 35);
+}
+
+</pre></body></html>
+
+
 ## Movimiento del personaje
+
+<html><body><pre>
+<span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;alien</span>
+<span style="color: #30987F;">void</span> drawAlien() {
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (isJumping) {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">image</span>(alienJump, alienX, alienY, 200, 200); <span style="color: #656565;">//Si esta saltando se carga el gif de salto</span>
+&nbsp;&nbsp;}&nbsp;<span style="color: #6D9810;">else</span> {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">image</span>(alien, alienX, alienY, 200, 200); <span style="color: #656565;">//si no esta saltando se carga el gif normal del alien</span>
+&nbsp;&nbsp;}
+}
+
+<span style="color: #656565;">//Movimiento&nbsp;del&nbsp;alien</span>
+<span style="color: #30987F;">void</span> moveAlien() {
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (<span style="color: #DB4D7A;">keyPressed</span>){
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #6D9810;">if</span>(<span style="color: #DB4D7A;">keyCode</span> == <span style="color: #754891;">LEFT</span>) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alienX&nbsp;-=&nbsp;15;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;}&nbsp;<span style="color: #6D9810;">else</span> <span style="color: #6D9810;">if</span>(<span style="color: #DB4D7A;">keyCode</span> == <span style="color: #754891;">RIGHT</span>) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alienX&nbsp;+=&nbsp;15;
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (<span style="color: #DB4D7A;">keyPressed</span> &amp;&amp; <span style="color: #DB4D7A;">key</span> == <span style="color: #738A63;">&apos; &apos;</span> &amp;&amp; !isJumping) {
+&nbsp;&nbsp;&nbsp;&nbsp;alienVelocity&nbsp;=&nbsp;-13;&nbsp;<span style="color: #656565;">// Hacer que el alien salte</span>
+&nbsp;&nbsp;&nbsp;&nbsp;isJumping&nbsp;=&nbsp;<span style="color: #30987F;">true</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;score++;&nbsp;<span style="color: #656565;">// Aumentar el contador de saltos del alien</span>
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (isJumping) {
+&nbsp;&nbsp;&nbsp;&nbsp;alienY&nbsp;+=&nbsp;alienVelocity;
+&nbsp;&nbsp;&nbsp;&nbsp;alienVelocity&nbsp;+=&nbsp;gravity;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (alienY &gt;= groundLevel) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alienY&nbsp;=&nbsp;groundLevel;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;isJumping&nbsp;=&nbsp;<span style="color: #30987F;">false</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;}&nbsp;
+}
+
+<span style="color: #656565;">//Caracter&#237;sticas&nbsp;del&nbsp;robot</span>
+<span style="color: #30987F;">void</span> drawRobot(){
+&nbsp;&nbsp;<span style="color: #006698;">image</span>(robot, robotX, robotY, 200, 150);
+}
+&nbsp;
+<span style="color: #656565;">//Movimiento&nbsp;del&nbsp;robot</span>
+<span style="color: #30987F;">void</span> moveRobot(){
+&nbsp;&nbsp;robotX&nbsp;-=&nbsp;robotSpeed;
+&nbsp;&nbsp;
+&nbsp;&nbsp;<span style="color: #656565;">// Si el robot se sale de la pantalla, lo volvemos a colocar al final</span>
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (robotX &lt; -200) {
+&nbsp;&nbsp;&nbsp;&nbsp;robotX&nbsp;=&nbsp;1000;
+&nbsp;&nbsp;}
+
+</pre></body></html>
 
 ## Relación con el puerto serial
 
 ## Sistema de colisión
 
+<html><body><pre>
+&nbsp;&nbsp;<span style="color: #656565;">//Sistema de colisiones</span>
+&nbsp;&nbsp;<span style="color: #656565;">// Comprobar si el alien choca con el robot</span>
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (<span style="color: #006698;">dist</span>(alienX + 100, alienY - 100, robotX + 100, groundLevel - 100) &lt; 110) {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">image</span>(explosion,robotX, robotY, 100,100); <span style="color: #656565;">//Cargar gif de la explosion</span>
+&nbsp;&nbsp;&nbsp;&nbsp;explote.play();&nbsp;<span style="color: #656565;">//cargar sonido de explosion</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">fill</span>(#20F5EF);
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">textFont</span>(pixelFont); <span style="color: #656565;">//Llamar a la fuente pixeleada y usarla para el texto</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">textSize</span>(80); <span style="color: #656565;">//tama&#241;o de la fuente</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">text</span>(<span style="color: #738A63;">&quot;GAME OVER&quot;</span>, 350, 300); <span style="color: #656565;">//texto que se muestra en pantalla</span>
+&nbsp;&nbsp;&nbsp;&nbsp;song.pause();&nbsp;<span style="color: #656565;">//Detener la m&#250;sica</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">noLoop</span>(); <span style="color: #656565;">// Detener el juego</span>
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
 ## Puntuación
+
+<html><body><pre>
+&nbsp;&nbsp;<span style="color: #656565;">// Aumentar la velocidad del robot</span>
+&nbsp;&nbsp;robotSpeed&nbsp;+=&nbsp;0.009;
+&nbsp;&nbsp;
+&nbsp;&nbsp;<span style="color: #656565;">// Mostrar el contador de saltos del alien con la fuente pixeleada</span>
+&nbsp;&nbsp;<span style="color: #006698;">fill</span>(#7CE8E7);
+&nbsp;&nbsp;<span style="color: #006698;">textFont</span>(pixelFont); <span style="color: #656565;">//Llamar a la fuente pixeleada y usarla para el texto</span>
+&nbsp;&nbsp;<span style="color: #006698;">textSize</span>(35);
+&nbsp;&nbsp;<span style="color: #006698;">text</span>(<span style="color: #738A63;">&quot;Score: &quot;</span> + score, 5, 33);
+&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #656565;">// Cuando el puntaje llegue a 21 se va a detener el loop del juego</span>
+&nbsp;&nbsp;<span style="color: #6D9810;">if</span> (score == 20) {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #006698;">noLoop</span>();
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
