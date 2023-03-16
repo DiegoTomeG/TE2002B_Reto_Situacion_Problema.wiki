@@ -1,3 +1,1 @@
-Texto
-
-## hola
+Para las tranasisiones 
