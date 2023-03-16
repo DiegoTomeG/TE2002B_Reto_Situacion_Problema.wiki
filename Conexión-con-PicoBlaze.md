@@ -3,3 +3,5 @@ Para alcanzar nuestro objetivo de controlar nuestro videojuego con nuestro acele
 * Realizar la lectura del acelerómetro, los 16 bits para cada uno de los ejes
 * Interpretar la información del acelerómetro y, acorde con nuestros intereses, decodificar dicha información. 
 * Realizar la comunicación entre nuestro dato decodificado y el puerto serial
+
+
