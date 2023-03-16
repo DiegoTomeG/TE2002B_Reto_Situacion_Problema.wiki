@@ -6,3 +6,9 @@ Para el tercer nivel de nuestro juego el usuario tendrá que manipular a un terc
 ## Movimiento del personaje
 
 ## Relación con el puerto serial 
+
+## Colisiones
+
+## Plataformas
+
+## Puntuación y salud
