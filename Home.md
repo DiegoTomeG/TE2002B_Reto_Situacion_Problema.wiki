@@ -4,12 +4,12 @@ Como principal situación del juego fue el realizar un juego creado en el progra
 
 ## Especificaciones del reto
 
-* **Processing:**
+* * * * **Processing:**
 
-* **Vivado VHDL:**
+* * * * **Vivado VHDL:**
 
-* **PicoBlaze Lenguaje ensamblador:**
+* * * * **PicoBlaze Lenguaje ensamblador:**
 
-* **Conexión serial:**
+* * * * **Conexión serial:**
 
-* **Putty:**
+* * * * **Putty:**
