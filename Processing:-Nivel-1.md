@@ -63,6 +63,34 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 </pre></body></html>
 
 ## Puntos aleatorios
+Los métodos drawPoint() y movePoint() se llaman en la selección de pantalla dentro del draw().
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> drawPoint(){
+&nbsp;<span style="color: #CE94F0;">image</span>(point, pointX, pointY, 50, 50);
+}
+
+</pre></body></html>
+
+movePoint() es el encargado de definir los puntos aleatorios dentro del eje Y siempre y cuando exista una colisión además de ello se encarga de incrementar los valores del score.
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> movePoint(){  <span style="color: #5E5E5E;">//Movimiento del punto</span>
+&nbsp;&nbsp;&nbsp;pointX&nbsp;-=&nbsp;pointSpeed;&nbsp;
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (pointX &lt; -200) { <span style="color: #5E5E5E;">//Mueve el punto en el mismo eje de las X</span>
+&nbsp;&nbsp;&nbsp;&nbsp;pointX&nbsp;=&nbsp;1000;
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (( <span style="color: #CE94F0;">dist</span>(insectoX + 100, insectoY - 100, pointX + 100, pointY - 100) &lt; 110) &amp;&amp; collision == <span style="color: #B813C0;">false</span>) {
+&nbsp;&nbsp;&nbsp;&nbsp;scoreL1&nbsp;=&nbsp;scoreL1&nbsp;+&nbsp;1;&nbsp;<span style="color: #5E5E5E;">// Detener el juego</span>
+&nbsp;&nbsp;&nbsp;&nbsp;pointY&nbsp;=&nbsp;<span style="color: #CE94F0;">random</span>(<span style="color: #D13B82;">height</span>); <span style="color: #5E5E5E;">//Crea valor random en Y</span>
+&nbsp;&nbsp;&nbsp;&nbsp;pointX&nbsp;=&nbsp;800;&nbsp;&nbsp;<span style="color: #5E5E5E;">//El valor de X se reinicia para aparecer en el mismo origen</span>
+&nbsp;&nbsp;&nbsp;&nbsp;collision&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>; <span style="color: #5E5E5E;">//Detecta que hay una colision</span>
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">else</span> {
+&nbsp;&nbsp;&nbsp;&nbsp;collision&nbsp;=&nbsp;<span style="color: #B813C0;">false</span>;
+&nbsp;&nbsp;}
+}
+</pre></body></html>
 
 ## Puntuación
 Dentro de la función showScoreL1() solo se presentan los datos guardados dentro de la variable scoreL1 y LetraNew además de ello se le añade el tipo de fuente pixelFont que pertenece a una tipografía dentro de los archivos del juego.
