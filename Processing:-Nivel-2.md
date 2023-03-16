@@ -200,6 +200,9 @@ Como este nivel tendrá el choque contra el robot, tendremos que poner un sistem
 
 </pre></body></html>
 
+<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 14 53 40" src="https://user-images.githubusercontent.com/118226099/225750294-a2bb3375-8959-46a8-b027-84018bf6edd0.png">
+
+
 ## Puntuación
 
 <html><body><pre>
