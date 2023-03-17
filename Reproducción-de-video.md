@@ -18,9 +18,8 @@
 
 ### Nivel 1
 
-![image](https://user-images.githubusercontent.com/94876975/225814402-b2eb590e-3f0c-4095-a97f-822cd49e50e1.png)
-![image](https://user-images.githubusercontent.com/94876975/225814817-ab2ea2c4-7127-41c3-8640-2c9df51956cd.png)
-
+<img width="300" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225814402-b2eb590e-3f0c-4095-a97f-822cd49e50e1.png">
+<img width="300" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225814817-ab2ea2c4-7127-41c3-8640-2c9df51956cd.png">
 
 
 <html><body><pre>
