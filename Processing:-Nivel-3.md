@@ -55,6 +55,46 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782860-0a4c78f3-d592-4789-ade0-1132b5a606cc.gif>
 
 
+## Animaciones de movimiento
+
+<html><body><pre>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span>(<span style="color: #D13B82;">keyPressed</span> &amp;&amp; <span style="color: #D13B82;">key</span>==<span style="color: #008DAF;">&apos; &apos;</span>){ <span style="color: #5E5E5E;">//Animaciones de disparo</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(lookR){ <span style="color: #CE94F0;">image</span>(dQR, xP3, yP3, widthP, heightP); } 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span>{ <span style="color: #CE94F0;">image</span>(dQL,xP3,yP3,widthP, heightP); }     
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span>(right){ <span style="color: #5E5E5E;">//Animaciones de movimiento (derecha)</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(!isJumping_lvl3 &amp;&amp; !isFalling){ <span style="color: #CE94F0;">image</span>(DWR, xP3, yP3,widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span> { 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(ySpeed_lvl3 &lt; 0){ <span style="color: #CE94F0;">image</span>(jumpR, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span> { <span style="color: #CE94F0;">image</span>(fallR, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span>(left){ <span style="color: #5E5E5E;">//Animaciones de movimiento (izquierda)</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(!isJumping_lvl3 &amp;&amp; !isFalling){ <span style="color: #CE94F0;">image</span>(DWL, xP3, yP3,widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span>{
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(ySpeed_lvl3 &lt; 0){ <span style="color: #CE94F0;">image</span>(jumpL, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span> { <span style="color: #CE94F0;">image</span>(fallL, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">else</span>{ <span style="color: #5E5E5E;">//Jugador sin moviento (izquierda-derecha), se incluye una animaci&#243;n</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(lookR){
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(!isJumping_lvl3){ <span style="color: #CE94F0;">image</span>(DQR, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span>(ySpeed_lvl3 &lt; 0){ <span style="color: #CE94F0;">image</span>(jumpR, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span>{ <span style="color: #CE94F0;">image</span>(fallR, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span> (!lookR){ 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(!isJumping_lvl3){ <span style="color: #CE94F0;">image</span>(DQL, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span>(ySpeed_lvl3 &lt; 0){ <span style="color: #CE94F0;">image</span>(jumpL, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">else</span>{ <span style="color: #CE94F0;">image</span>(fallL, xP3, yP3, widthP, heightP); }
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Animamos el disparo</span>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(disp, xBullet, yBullet, 50, 50);
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(enemyAnimation, xEnemy, yEnemy, 120, 120);  
+
+</pre></body></html>
+
+
 ## Relación con el puerto serial 
 
 
@@ -81,6 +121,35 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783809-2f1d280a-65d5-4c4c-b2af-eb0a1e079269.gif>
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225784062-4cee20f7-fa03-4798-9d2b-6cf8909c9b4a.gif>
+
+
+<html><body><pre>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Verificamos colisiones entre disparo y enemigo </span>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span>((yBullet + 50 &gt; yEnemy &amp;&amp; yBullet  &lt; yEnemy + 100 )&amp;&amp; (xBullet+50 &gt; xEnemy &amp;&amp; xBullet &lt; xEnemy) &amp;&amp; moveBulletR ){
+&nbsp;&nbsp;&nbsp;&nbsp;auxX&nbsp;=&nbsp;xEnemy;auxY&nbsp;=&nbsp;yEnemy;&nbsp;yBullet&nbsp;=&nbsp;-500;&nbsp;xBullet&nbsp;=1100;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;enemy&nbsp;=&nbsp;<span style="color: #B813C0;">false</span>;     
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(ex,auxX, auxY, 100,100);
+&nbsp;&nbsp;&nbsp;&nbsp;score_lvl3&nbsp;+=1;
+&nbsp;&nbsp;&nbsp;&nbsp;exploteL3.play();exploteL3.rewind();
+&nbsp;&nbsp;}
+&nbsp;<span style="color: #00B080;">if</span>((yBullet + 50 &gt; yEnemy &amp;&amp; yBullet  &lt; yEnemy + 100 )&amp;&amp; (xBullet &gt; xEnemy &amp;&amp; xBullet - 50&lt; xEnemy)&amp;&amp;moveBulletL){
+&nbsp;&nbsp;&nbsp;&nbsp;auxX&nbsp;=&nbsp;xEnemy;auxY&nbsp;=&nbsp;yEnemy;&nbsp;yBullet&nbsp;=&nbsp;-500;&nbsp;xBullet&nbsp;=1100;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;enemy&nbsp;=&nbsp;<span style="color: #B813C0;">false</span>;     
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(ex,auxX, auxY, 100,100);
+&nbsp;&nbsp;&nbsp;&nbsp;score_lvl3&nbsp;+=1;
+&nbsp;&nbsp;&nbsp;&nbsp;exploteL3.play();exploteL3.rewind();
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Comprobamos una colisi&#243;n entre el enemigo y el jugador</span>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span>((xEnemy &lt; xP3 + widthP &amp;&amp; xEnemy &gt; xP3 ) &amp;&amp; (yEnemy &lt; yP3 + heightP &amp;&amp; yEnemy + 100 &gt; yP3)){
+&nbsp;&nbsp;&nbsp;&nbsp;auxX&nbsp;=&nbsp;xEnemy;&nbsp;auxY&nbsp;=&nbsp;yEnemy;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;enemy&nbsp;=&nbsp;<span style="color: #B813C0;">false</span>; 
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(ex, xP3, yP3, 300,300);
+&nbsp;&nbsp;&nbsp;&nbsp;health_lvl3&nbsp;-=10;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;exploteL3.play();
+&nbsp;&nbsp;&nbsp;&nbsp;exploteL3.rewind();
+&nbsp;&nbsp;}
+
+</pre></body></html>
 
 ## Plataformas
 
@@ -109,7 +178,6 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 
 ## Puntuación y salud
-
 
 
 
