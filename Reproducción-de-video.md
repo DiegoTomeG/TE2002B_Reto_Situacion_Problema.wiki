@@ -42,6 +42,7 @@
 ### Nivel 2
 
 ![image](https://user-images.githubusercontent.com/94876975/225814510-37a7dad5-3ee1-4a60-b3a0-b91f89b76fb2.png)
+![image](https://user-images.githubusercontent.com/94876975/225818647-7185502c-6c84-4c61-9c3a-a8e753f5ae32.png)
 
 
 <html><body><pre>
@@ -66,6 +67,9 @@
 
 
 ### Nivel 3
+![image](https://user-images.githubusercontent.com/94876975/225818478-49c6ad35-1cc4-4497-94de-a2d0d8fc3b06.png)
+![image](https://user-images.githubusercontent.com/94876975/225818753-a121335f-f8e6-437b-83e4-25cc4453283a.png)
+
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen5(){
