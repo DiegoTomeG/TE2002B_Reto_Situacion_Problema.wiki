@@ -196,6 +196,8 @@ Las plataformas son objetos que se crean en el mapa con caracteristicas
 
 </pre></body></html>
 
+Una vez creadas las plataformas es necesario evaluar si el jugador se encuentra encima de ellas y por lo tanto se requiere de evaluar la posición en la cual se encuentra localizado.
+
 <html><body><pre>
 <span style="color: #B813C0;">void</span> onPlatform(){ <span style="color: #5E5E5E;">//Se verifica si el jugador esta sobre plataforma</span>
 &nbsp;&nbsp;<span style="color: #00B080;">if</span>( (xP3 + 50 &gt; ptx3 &amp;&amp; xP3 +50 &lt; ptx3 + largoP) &amp;&amp; (yP3 + heightP &lt;= pty3 ) ){
