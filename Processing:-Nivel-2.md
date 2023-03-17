@@ -116,6 +116,8 @@ Para el movimiento del personaje consiste en que cuando presionemos la tecla de 
 &nbsp;&nbsp;}
 }
 
+
+
 <span style="color: #656565;">//Movimiento&nbsp;del&nbsp;alien</span>
 <span style="color: #30987F;">void</span> moveAlien() {
 &nbsp;&nbsp;<span style="color: #6D9810;">if</span> (<span style="color: #DB4D7A;">keyPressed</span>){
