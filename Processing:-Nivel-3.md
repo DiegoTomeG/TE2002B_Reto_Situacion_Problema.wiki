@@ -6,17 +6,11 @@ Para el tercer nivel de nuestro juego el usuario tendrá que manipular a un terc
 
 Previo a realizar la codificación del nivel, es esencial importar las librerías que de las que vamos a hacer uso. Basta con importar dichas librerías una sola vez en todo el código (lo cual se realiza desde antes de la descripción del nivel 1). Estas librerías nos permitirán usar gifs, audios y videos con el fin de mejorar la experiencia de nuestros usuarios. A continuación, mostramos algunos de los gifs que usamos para modelar el movimiento de nuestro personaje: 
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782621-a3d40df3-05a5-4294-9d6e-4e3ded2c57d5.gif>
-
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782860-0a4c78f3-d592-4789-ade0-1132b5a606cc.gif>
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783582-e7ea9961-456d-491c-9741-6db757ed13d6.gif>
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783466-8399b28b-6618-4c19-97b6-4a8994fb2e43.gif>
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783582-e7ea9961-456d-491c-9741-6db757ed13d6.gif>
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783809-2f1d280a-65d5-4c4c-b2af-eb0a1e079269.gif>
-
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225784062-4cee20f7-fa03-4798-9d2b-6cf8909c9b4a.gif>
 
 <html><body><pre>
 <span style="color: #30987F;">import</span> gifAnimation.*; <span style="color: #656565;">//libreria para el uso de gifs</span>
@@ -56,6 +50,11 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 
 ## Movimiento del personaje
 
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782621-a3d40df3-05a5-4294-9d6e-4e3ded2c57d5.gif>
+
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782860-0a4c78f3-d592-4789-ade0-1132b5a606cc.gif>
+
+
 ## Relación con el puerto serial 
 
 
@@ -78,6 +77,10 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 </pre></body></html>
 
 ## Colisiones
+
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783809-2f1d280a-65d5-4c4c-b2af-eb0a1e079269.gif>
+
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225784062-4cee20f7-fa03-4798-9d2b-6cf8909c9b4a.gif>
 
 ## Plataformas
 
