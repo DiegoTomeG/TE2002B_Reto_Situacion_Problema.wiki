@@ -158,6 +158,10 @@ Para el movimiento del personaje consiste en que cuando presionemos la tecla de 
 
 </pre></body></html>
 
+
+<img width="770" alt="Captura de pantalla 2023-03-16 a la(s) 22 58 53" src="https://user-images.githubusercontent.com/118226099/225816723-2a12224e-6608-4ed7-beaa-674c2d8d4518.png">
+
+
 ## Relación con el puerto serial
 
 Para la lectura del puerto serial se necesita la librería processing.serial.* de la cual es necesario crear un objeto del tipo serial que en este caso fue llamado “MiPuerto”; dentro del setup() se agregan las características correspondientes al nombre del puerto y la velocidad de transmisión.
