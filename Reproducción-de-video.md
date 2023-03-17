@@ -45,7 +45,6 @@ Para poder generar la pausa de las pantallas fue necesario ocupar de las funcion
 
 </pre></body></html>
 
-</pre></body></html>
 
 ### Nivel 2
 
