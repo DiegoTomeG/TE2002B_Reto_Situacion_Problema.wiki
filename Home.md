@@ -6,7 +6,7 @@ Hacer la conexión adecuada con Vivado y PicoBlaze para que en conjunto pudieran
 
 ## Especificaciones del reto
 
-* **Processing:** Crear un juego que contenga imágenes, fondo, musica de fondo y tenga una jugabilidad adecuada, así como un sistema de puntaje, contará con dos jugadores o puede ser solo un juego pero que se pueda jugar tanto con la tarjeta Arty como con el teclado de la computadora.
+* **Processing:** Crear un juego que contenga imágenes, fondo, musica y que cuente con una jugabilidad adecuada, así como un sistema de puntaje. El juego podrá contar con dos jugadores o, en dado caso, un solo jugador pero permitiendo controlar los movimientos tanto con tarjeta Arty como con el teclado de la computadora.
 
 * **PicoBlaze Lenguaje ensamblador:** Realizar un código en lenguaje ensamblador que permita realizar la lectura de datos de un acelerómetro, interpretarla y entregar una salida por puerto serial indicando el movimiento de nuestros personajes del juego de processing. 
 
