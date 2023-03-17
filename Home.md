@@ -6,9 +6,9 @@ Como principal situación del juego fue el realizar un juego creado en el progra
 
 * **Processing:** Crear un juego que contenga imágenes, fondo, musica de fondo y tenga una jugabilidad adecuada, así como un sistema de puntaje, contará con dos jugadores o puede ser solo un juego pero que se pueda jugar tanto con la tarjeta Arty como con el teclado de la computadora.
 
-* **Vivado VHDL:** 
+* **PicoBlaze Lenguaje ensamblador:** Realizar un código en lenguaje ensamblador que permita realizar la lectura de datos de un acelerómetro, interpretarla y entregar una salida por puerto serial indicando el movimiento de nuestros personajes del juego de processing. 
 
-* **PicoBlaze Lenguaje ensamblador:** 
+* **Vivado VHDL:** Crear un proyecto en vivado que, en conjunto con el código en lenguaje ensamblador y otros archivos .vhd nos permitan realizar la programación de nuestra FPGA con el objetivo de controlar las acciones del juego directamente desde el acelerometro. 
 
 * **Conexión serial:** Hacer la correcta conexión serial con processing para que processing pueda recibir que movimientos va a querer identificar para los ejes de la tarjeta ARTY, de esta forma la arty va a poder ser manejada como un sensor con ayuda del acelerómetro para que pueda funcionar como un mando para el juego.
 
