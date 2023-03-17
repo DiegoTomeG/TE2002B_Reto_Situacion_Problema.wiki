@@ -14,8 +14,6 @@ Previo a realizar la codificación del nivel, es esencial importar las librería
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783582-e7ea9961-456d-491c-9741-6db757ed13d6.gif>
 
-<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783582-e7ea9961-456d-491c-9741-6db757ed13d6.gif>
-
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783809-2f1d280a-65d5-4c4c-b2af-eb0a1e079269.gif>
 
 
