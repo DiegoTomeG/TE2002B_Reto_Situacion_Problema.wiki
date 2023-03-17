@@ -57,6 +57,11 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 
 ## Animaciones de movimiento
 
+
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806350-048e201b-4d19-4562-92b3-995848db5be9.png>
+
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806397-35ea4ecf-ff4f-4b85-adb6-32225de3ff46.png>
+
 <html><body><pre>
 &nbsp;&nbsp;<span style="color: #00B080;">if</span>(<span style="color: #D13B82;">keyPressed</span> &amp;&amp; <span style="color: #D13B82;">key</span>==<span style="color: #008DAF;">&apos; &apos;</span>){ <span style="color: #5E5E5E;">//Animaciones de disparo</span>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #00B080;">if</span>(lookR){ <span style="color: #CE94F0;">image</span>(dQR, xP3, yP3, widthP, heightP); } 
