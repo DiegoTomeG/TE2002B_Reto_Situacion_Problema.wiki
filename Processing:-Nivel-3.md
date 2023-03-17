@@ -86,8 +86,30 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 <img width="200" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/118226099/225793540-6f1d2ccd-80f4-4082-92fd-26f887f8fd54.png>
 
+<html><body><pre>
+<span style="color: #B813C0;">void</span> onPlatform(){ <span style="color: #5E5E5E;">//Se verifica si el jugador esta sobre plataforma</span>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span>( (xP3 + 50 &gt; ptx3 &amp;&amp; xP3 +50 &lt; ptx3 + largoP) &amp;&amp; (yP3 + heightP &lt;= pty3 ) ){
+&nbsp;&nbsp;&nbsp;&nbsp;limitY&nbsp;=&nbsp;pty3-heightP;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #5E5E5E;">//onPlatform = true; </span>
+&nbsp;&nbsp;}<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span>((xP3 + 50 &gt; ptx2 &amp;&amp; xP3 +50 &lt; ptx2 + largoP) &amp;&amp; (yP3 + heightP &lt;= pty2) ){
+&nbsp;&nbsp;&nbsp;&nbsp;isFalling&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>; 
+&nbsp;&nbsp;&nbsp;&nbsp;limitY&nbsp;=&nbsp;pty2-heightP;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #5E5E5E;">//onPlatform = false; </span>
+&nbsp;&nbsp;}&nbsp;<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span> ((xP3 + 50 &gt; ptx1 &amp;&amp; xP3 +50 &lt; ptx1 + largoP) &amp;&amp; (yP3 + heightP &lt;= pty1 )){
+&nbsp;&nbsp;&nbsp;&nbsp;isFalling&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>; 
+&nbsp;&nbsp;&nbsp;&nbsp;limitY&nbsp;=&nbsp;pty1-heightP;&nbsp;
+&nbsp;&nbsp;}<span style="color: #00B080;">else</span> <span style="color: #00B080;">if</span>(!isJumping_lvl3) {
+&nbsp;&nbsp;&nbsp;&nbsp;limitY&nbsp;=&nbsp;groundlevel_lvl3;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;isFalling&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>; 
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
+
 
 ## Puntuación y salud
+
 
 
 
