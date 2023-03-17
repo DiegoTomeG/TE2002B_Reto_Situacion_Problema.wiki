@@ -1,5 +1,21 @@
 ## Libreria
 
+<html><body><pre>
+<span style="color: #B813C0;">import</span> processing.video.*; <span style="color: #5E5E5E;">//Libreria para el procesamiento de video</span>
+
+</pre></body></html>
+
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> movieEvent(Movie m) { <span style="color: #5E5E5E;">//Clase de la libreria de video para leer videos</span>
+&nbsp;&nbsp;m.read();
+}
+
+</pre></body></html>
+
+## Videos de transición 
+
+
 ### Transición nivel 1
 
 <html><body><pre>
