@@ -180,4 +180,16 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 ## Puntuación y salud
 
 
+<html><body><pre>
+&nbsp;&nbsp;<span style="color: #5E5E5E;">// Mostrar el contador enemigos eliminados con la fuente pixeleada</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">fill</span>(#7CE8E7);
+&nbsp;&nbsp;<span style="color: #CE94F0;">textFont</span>(pixelFont); <span style="color: #5E5E5E;">//Llamar a la fuente pixeleada y usarla para el texto</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">textSize</span>(35);
+&nbsp;&nbsp;<span style="color: #CE94F0;">text</span>(<span style="color: #008DAF;">&quot;Score: &quot;</span> + score_lvl3, 5, 33);
+&nbsp;&nbsp;<span style="color: #5E5E5E;">//Mostrar el contador de vida con la fuente pixeleada </span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">fill</span>(#7CE8E7);
+&nbsp;&nbsp;<span style="color: #CE94F0;">textFont</span>(pixelFont); <span style="color: #5E5E5E;">//Llamar a la fuente pixeleada y usarla para el texto</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">textSize</span>(35);
+&nbsp;&nbsp;<span style="color: #CE94F0;">text</span>(<span style="color: #008DAF;">&quot;Health: &quot;</span> + health_lvl3, 5, 66);
 
+</pre></body></html>
