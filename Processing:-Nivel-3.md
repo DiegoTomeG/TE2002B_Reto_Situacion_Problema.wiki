@@ -9,6 +9,8 @@ Previo a realizar la codificación del nivel, es esencial importar las librería
 <img width="280" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782621-a3d40df3-05a5-4294-9d6e-4e3ded2c57d5.gif>
 
 
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782860-0a4c78f3-d592-4789-ade0-1132b5a606cc.gif>
+
 ## Movimiento del personaje
 
 ## Relación con el puerto serial 
