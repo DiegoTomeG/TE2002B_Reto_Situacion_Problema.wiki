@@ -237,3 +237,8 @@ Cada que existe un disparo o una colisión la cantidad de puntos y de vida incre
 &nbsp;&nbsp;<span style="color: #CE94F0;">text</span>(<span style="color: #008DAF;">&quot;Health: &quot;</span> + health_lvl3, 5, 66);
 
 </pre></body></html>
+
+<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 22 56 03" src="https://user-images.githubusercontent.com/118226099/225816242-49fcb7c9-77d5-42bd-bc16-bb4864a82e5f.png">
+
+<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 22 56 13" src="https://user-images.githubusercontent.com/118226099/225816282-b51ab4ce-f97f-4f1c-8c28-a5067ab55bf8.png">
+
