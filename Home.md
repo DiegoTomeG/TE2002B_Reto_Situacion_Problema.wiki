@@ -8,8 +8,8 @@ Como principal situación del juego fue el realizar un juego creado en el progra
 
 * **Vivado VHDL:** 
 
-* **PicoBlaze Lenguaje ensamblador:**
+* **PicoBlaze Lenguaje ensamblador:** 
 
-* **Conexión serial:**
+* **Conexión serial:** Hacer la correcta conexión serial con processing para que processing pueda recibir que movimientos va a querer identificar para los ejes de la tarjeta ARTY, de esta forma la arty va a poder ser manejada como un sensor con ayuda del acelerómetro para que pueda funcionar como un mando para el juego.
 
 * **Putty:** Hacer la conexión serial con la ejecución de vivado para observar que se estan mostrando las posiciones de los ejes de la Arty correctamente cuando se hace el movimiento de esta continuamente.
