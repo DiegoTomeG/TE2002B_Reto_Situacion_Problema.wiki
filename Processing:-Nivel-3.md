@@ -13,6 +13,8 @@ Previo a realizar la codificación del nivel, es esencial importar las librería
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783466-8399b28b-6618-4c19-97b6-4a8994fb2e43.gif>
 
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225783582-e7ea9961-456d-491c-9741-6db757ed13d6.gif>
+
 
 ## Movimiento del personaje
 
