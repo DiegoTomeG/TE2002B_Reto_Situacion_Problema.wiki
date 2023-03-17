@@ -15,9 +15,9 @@ Ya con ello, pudimos abrir el alíen que quisiéramos y podemos observar como es
 Teniendo como base estas animaciones pudimos recortarlas y hacer cada una png de esta forma no tendrían fondo y sería mejor para la visualización del juego; ahora con un programa llamado PISKEL: https://www.piskelapp.com. Nos ayudo para la base de las animaciones para formar nuestros personajes en animaciones GIF por cada Frame para que el personaje se pudiera ver más fluido, tuvimos que hacer cada Frame de movimiento para que pudiera verse mejor visualmente:
 
 
-<img width="450" alt="Captura de pantalla 2023-03-15 a la(s) 21 56 23" src="https://user-images.githubusercontent.com/118226099/225810832-8ebd86b6-a685-40e7-95d7-19db29ad2fb5.png">
+<img width="550" alt="Captura de pantalla 2023-03-15 a la(s) 21 56 23" src="https://user-images.githubusercontent.com/118226099/225810832-8ebd86b6-a685-40e7-95d7-19db29ad2fb5.png">
 
-<img width="450" alt="Captura de pantalla 2023-03-15 a la(s) 21 56 34" src="https://user-images.githubusercontent.com/118226099/225810902-fd64ab07-612a-47dc-95d4-41cc9463cac4.png">
+<img width="550" alt="Captura de pantalla 2023-03-15 a la(s) 21 56 34" src="https://user-images.githubusercontent.com/118226099/225810902-fd64ab07-612a-47dc-95d4-41cc9463cac4.png">
 
 Con ello fuimos trabajando cada personaje y enemigo en esta aplicación, realizando cambio frame por Frame para poder hacer la animación que resulta verse del todo bien en nuestro juego, de manera que a la hora de la ejecución pudiera verse el movimiento del alíen fluido y que las animaciones tuvieran sentido con el movimiento que el usuario le estuviera dando al personaje. Por último también para el Nivel 1 y Nivel 2 quisimos animar el fondo también con un GIF ya que se vería mejor para que diera la impresión de que el personaje esta en constante movimiento.
 
