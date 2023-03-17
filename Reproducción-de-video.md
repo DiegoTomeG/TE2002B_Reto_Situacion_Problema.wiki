@@ -26,18 +26,24 @@ Para poder generar la pausa de las pantallas fue necesario ocupar de las funcion
 
 
 <html><body><pre>
-<span style="color: #B813C0;">void</span> screen2(){ <span style="color: #5E5E5E;">//Agregar personajes y movimiento al nivel 1</span>
-&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0); <span style="color: #5E5E5E;">//Nuevo fondo vacio</span>
-&nbsp;&nbsp;songL1.play();&nbsp;<span style="color: #5E5E5E;">//Reproduce musica del L1</span>
-&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(insectoF, 0, 0, 988,628); <span style="color: #5E5E5E;">//Fondo de pantalla de L1</span>
-&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(insecto, insectoX, insectoY, 150, 150); <span style="color: #5E5E5E;">//Personaje principal aparece</span>
-&nbsp;&nbsp;showScoreL1();&nbsp;<span style="color: #5E5E5E;">//Llama a la funcion de Score</span>
-&nbsp;&nbsp;moveInsecto();&nbsp;<span style="color: #5E5E5E;">//Se encarga de mover al personaje</span>
-&nbsp;&nbsp;<span style="color: #00B080;">if</span>(scoreL1 &gt;= 5){ <span style="color: #5E5E5E;">//Continuar al video de transferencia 2 cuando se alcanzen los puntos necesarios</span>
-&nbsp;&nbsp;&nbsp;songL1.pause();&nbsp;<span style="color: #5E5E5E;">//Pausa la musica del L1</span>
-&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;3;&nbsp;<span style="color: #5E5E5E;">// Mueve a la siguiente pantalla</span>
+<span style="color: #B813C0;">void</span> screen1(){ <span style="color: #5E5E5E;">//Reproducir video de transicion 1</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0); <span style="color: #5E5E5E;">//Fondo blanco</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(movie, 0, 0, 988, 628);
+&nbsp;&nbsp;<span style="color: #FF4144;">float</span> md = movie.duration(); <span style="color: #5E5E5E;">//Duracion maxima del video</span>
+&nbsp;&nbsp;<span style="color: #FF4144;">float</span> mt = movie.time(); <span style="color: #5E5E5E;">//Duracion del video actual</span>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (mt &gt;= 3 &amp;&amp; press == <span style="color: #B813C0;">false</span> ) { <span style="color: #5E5E5E;">//Pausa de continuacion</span>
+&nbsp;&nbsp;&nbsp;movie.pause();
+&nbsp;&nbsp;&nbsp;press&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>;
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (<span style="color: #D13B82;">keyPressed</span> &amp;&amp; screen == 1) { <span style="color: #5E5E5E;">//Ejecucion continuacion de reproduccion</span>
+&nbsp;&nbsp;&nbsp;movie.play();
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (mt == md &amp;&amp; press == <span style="color: #B813C0;">true</span>) { <span style="color: #5E5E5E;">//Cambio despues de terminar el video</span>
+&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;2;
 &nbsp;&nbsp;}
 }
+
+</pre></body></html>
 
 </pre></body></html>
 
