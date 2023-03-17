@@ -18,6 +18,42 @@ Previo a realizar la codificación del nivel, es esencial importar las librería
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225784062-4cee20f7-fa03-4798-9d2b-6cf8909c9b4a.gif>
 
+<html><body><pre>
+<span style="color: #30987F;">import</span> gifAnimation.*; <span style="color: #656565;">//libreria para el uso de gifs</span>
+<span style="color: #30987F;">import</span> ddf.minim.*; <span style="color: #656565;">//libreria para el uso de audios</span>
+<span style="color: #30987F;">import</span> processing.video.*; <span style="color: #656565;">//Libreria para el procesamiento de video</span>
+<span style="color: #30987F;">import</span> processing.serial.*;
+
+</pre></body></html>
+
+ACA PONES MÁS INFO
+
+<html><body><pre>
+<span style="color: #656565;">//Juego&nbsp;3</span>
+<span style="color: #E7671C;">PImage</span> fondo, jumpR, jumpL, fallR, fallL, shoot,
+platform,&nbsp;disp,&nbsp;dQR,&nbsp;dQL;
+Gif&nbsp;DQR,&nbsp;DQL,&nbsp;DWR,&nbsp;DWL,&nbsp;enemyAnimation,&nbsp;ex;&nbsp;
+<span style="color: #656565;">//variables&nbsp;booleanas&nbsp;para&nbsp;validaci&#243;n&nbsp;y&nbsp;comprobaci&#243;n</span>
+<span style="color: #E7671C;">boolean</span> right=<span style="color: #30987F;">false</span>, left=<span style="color: #30987F;">false</span>, up=<span style="color: #30987F;">false</span>, lookR=<span style="color: #30987F;">true</span>, isJumping_lvl3=<span style="color: #30987F;">false</span>, 
+moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL = <span style="color: #30987F;">false</span>, enemy = <span style="color: #30987F;">false</span>, isFalling = <span style="color: #30987F;">false</span>; 
+<span style="color: #656565;">//Algunas&nbsp;varaibles&nbsp;constantes</span>
+<span style="color: #E7671C;">int</span> xP3 = 5, yP3 = 360; <span style="color: #656565;">//Posici&#243;n del jugador en los ejes (iniciales); </span>
+<span style="color: #E7671C;">float</span> ySpeed_lvl3 = 0;  <span style="color: #656565;">//Velocidad del juador en el eje y</span>
+<span style="color: #E7671C;">int</span> largoP = 450, anchoP = 30; <span style="color: #656565;">//Son las dimensiones de las plataformas</span>
+<span style="color: #E7671C;">int</span> ptx1 = 150, pty1 = 400, ptx2 = -100, pty2 = 270 , ptx3 =200 , pty3 = 150; <span style="color: #656565;">//Posiciones de las plataformas</span>
+<span style="color: #E7671C;">int</span> limitY = 360, groundlevel_lvl3 = 360; <span style="color: #656565;">//Valores iniciales (limitY varia su valor dependiendo de las plataformas) </span>
+<span style="color: #E7671C;">int</span> heightP = 170, widthP = 152; <span style="color: #656565;">//Dimensiones de nuestro personaje</span>
+<span style="color: #E7671C;">float</span> gravity_lvl3 = 0.6; <span style="color: #656565;">//gravedad</span>
+<span style="color: #E7671C;">float</span> xEnemy = 1000, yEnemy,spdEnemy, auxX, auxY; <span style="color: #656565;">//Agregamos un valor a xEnemy para colocarlo inicialmente fuera de pantalla</span>
+<span style="color: #656565;">//El&nbsp;resto&nbsp;de&nbsp;las&nbsp;variables&nbsp;de&nbsp;Enemy&nbsp;obtienen&nbsp;un&nbsp;valor&nbsp;mediante&nbsp;random&nbsp;en&nbsp;la&nbsp;funcion&nbsp;UPDATE</span>
+<span style="color: #E7671C;">float</span> xBulSpeed = 15; <span style="color: #656565;">//Velocidad de los disparos</span>
+<span style="color: #E7671C;">int</span> xBullet, yBullet; <span style="color: #656565;">//Posiciones del proyectil o disparo </span>
+<span style="color: #E7671C;">int</span> score_lvl3 = 0; <span style="color: #656565;">//Lleva la puntuaci&#243;n del jugador (se incrementa al eliminar enemigos) </span>
+<span style="color: #E7671C;">int</span> health_lvl3 = 100; <span style="color: #656565;">//Lleva el conteo de vida (disminuye al contacto con un enemigo)</span>
+<span style="color: #E7671C;">int</span> loopF = 0;
+
+</pre></body></html>
+
 ## Movimiento del personaje
 
 ## Relación con el puerto serial 
