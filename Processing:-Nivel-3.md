@@ -60,6 +60,8 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806350-048e201b-4d19-4562-92b3-995848db5be9.png>
 
+<img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806517-edd67a63-b2e7-484e-a3dd-a1fd508cf124.png>
+
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806397-35ea4ecf-ff4f-4b85-adb6-32225de3ff46.png>
 
 <html><body><pre>
