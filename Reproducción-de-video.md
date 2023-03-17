@@ -16,7 +16,7 @@
 ## Videos de transición 
 
 
-### Transición nivel 1
+### Nivel 1
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen2(){ <span style="color: #5E5E5E;">//Agregar personajes y movimiento al nivel 1</span>
@@ -34,7 +34,7 @@
 
 </pre></body></html>
 
-### Transición nivel 2
+### Nivel 2
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen3(){
@@ -57,7 +57,7 @@
 </pre></body></html>
 
 
-### Transición nivel 3
+### Nivel 3
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen5(){
