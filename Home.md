@@ -1,8 +1,6 @@
 ## Introducción del reto
 
-El reto consistió en elaborar y diseñar un juego creado en el programa processing que tuviera un buen diseño y jugabilidad. El reto buscaba implementar los conocimientos que obtuvimos durante las 5 semanas del bloque, poniendo a prueba nuestro conocimiento sobre el lenguaje de VHDL y Picoblaze.
-Para el desarrollo de este reto hicimos uso de la tarjeta Arty (FPGA) y un acelerómetro y, además, tendríamos que hacer la conexión serial adecuada con los puertos para lograr que la tarjea Arty funcionaria como un sensor que pudiera captar movimientos para el videojuego. 
-Hacer la conexión adecuada con Vivado y PicoBlaze para que en conjunto pudieran trabajar como un mismo archivo dentro de vivado, lo que haría que nuestra tarjeta quedará ya programada con el alambrado correcto, generando una conexión serial con processing también y verificar en el programa de Putty si se esta ejecutando y captando las posiciones de los ejes de la tajeta y funcionará finalmente como un sensor de movimiento para controlar los movimientos del personaje en el juego de processing.
+El reto consistió en elaborar y diseñar un juego por medio del lenguaje gráfico en processing que ocupase un acelerómetro, la intención es implementar los conocimientos obtenidos durante las 5 semanas del bloque de Diseño con lógica programable, en donde aprendimos a ocupar el FPGA Arty y configurarlo a través del entorno de desarrollo Vivado. Durante el desarrollo fue necesario realizar la programación en ensamblador que relacionara los puertos con el procesador, utilizar el lenguaje VHDL para describir y moldear componentes así como realizar conexiones en PicoBlaze.
 
 ## Especificaciones del reto
 
