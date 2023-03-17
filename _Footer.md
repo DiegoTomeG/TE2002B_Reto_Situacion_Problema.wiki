@@ -1,0 +1,76 @@
+## Libreria
+
+### Transición nivel 1
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> screen2(){ <span style="color: #5E5E5E;">//Agregar personajes y movimiento al nivel 1</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0); <span style="color: #5E5E5E;">//Nuevo fondo vacio</span>
+&nbsp;&nbsp;songL1.play();&nbsp;<span style="color: #5E5E5E;">//Reproduce musica del L1</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(insectoF, 0, 0, 988,628); <span style="color: #5E5E5E;">//Fondo de pantalla de L1</span>
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(insecto, insectoX, insectoY, 150, 150); <span style="color: #5E5E5E;">//Personaje principal aparece</span>
+&nbsp;&nbsp;showScoreL1();&nbsp;<span style="color: #5E5E5E;">//Llama a la funcion de Score</span>
+&nbsp;&nbsp;moveInsecto();&nbsp;<span style="color: #5E5E5E;">//Se encarga de mover al personaje</span>
+&nbsp;&nbsp;<span style="color: #00B080;">if</span>(scoreL1 &gt;= 5){ <span style="color: #5E5E5E;">//Continuar al video de transferencia 2 cuando se alcanzen los puntos necesarios</span>
+&nbsp;&nbsp;&nbsp;songL1.pause();&nbsp;<span style="color: #5E5E5E;">//Pausa la musica del L1</span>
+&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;3;&nbsp;<span style="color: #5E5E5E;">// Mueve a la siguiente pantalla</span>
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
+### Transición nivel 2
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> screen3(){
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0);
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(movie2, 0, 0, 988, 628);
+&nbsp;&nbsp;<span style="color: #FF4144;">float</span> md2 = movie2.duration();
+&nbsp;&nbsp;<span style="color: #FF4144;">float</span> mt2 = movie2.time();
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (mt2 &gt;= 1.7 &amp;&amp; press2 == <span style="color: #B813C0;">false</span> ) {
+&nbsp;&nbsp;&nbsp;movie2.pause();
+&nbsp;&nbsp;&nbsp;press2&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>;
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (<span style="color: #D13B82;">keyPressed</span> &amp;&amp; screen == 3) {
+&nbsp;&nbsp;&nbsp;movie2.play();
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (mt2 == md2 &amp;&amp; press2 == <span style="color: #B813C0;">true</span>  ) {
+&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;4;
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
+
+### Transición nivel 3
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> screen5(){
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0);
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(movie3, 0, 0, 988, 628);
+&nbsp;&nbsp;<span style="color: #FF4144;">float</span> md3 = movie3.duration();
+&nbsp;&nbsp;<span style="color: #FF4144;">float</span> mt3 = movie3.time();
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (mt3 &gt;= 2 &amp;&amp; press3 == <span style="color: #B813C0;">false</span> ) {
+&nbsp;&nbsp;&nbsp;&nbsp;movie3.pause();
+&nbsp;&nbsp;&nbsp;&nbsp;press3&nbsp;=&nbsp;<span style="color: #B813C0;">true</span>;
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (<span style="color: #D13B82;">keyPressed</span> &amp;&amp; screen == 5) {
+&nbsp;&nbsp;&nbsp;&nbsp;movie3.play();
+&nbsp;&nbsp;}
+&nbsp;&nbsp;<span style="color: #00B080;">if</span> (mt3 == md3 &amp;&amp; press3 == <span style="color: #B813C0;">true</span> ) {
+&nbsp;&nbsp;&nbsp;&nbsp;screen&nbsp;=&nbsp;6;
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
+### Creditos
+
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> screen7(){
+&nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0);
+&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(creditos, 0, 0, 988, 628);
+&nbsp;&nbsp;creditos.play();
+}
+
+</pre></body></html>
