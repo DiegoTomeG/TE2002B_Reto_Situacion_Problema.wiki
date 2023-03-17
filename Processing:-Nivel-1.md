@@ -6,6 +6,8 @@ La pantalla comienza con el personaje posicionado en las coordenadas (0,0) y un 
 
 <img width="180" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/94876975/225738411-3e8de1bc-68c4-445a-82b2-16b2f75bf864.gif">
 
+
+
 <img width="500" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src="https://user-images.githubusercontent.com/118226099/225793709-445ee9d6-b81c-40f8-bfa0-91e52a1d30db.gif">
 
 
