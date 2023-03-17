@@ -84,6 +84,9 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 ## Plataformas
 
+<img width="200" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/118226099/225793540-6f1d2ccd-80f4-4082-92fd-26f887f8fd54.png>
+
+
 ## Puntuación y salud
 
 
