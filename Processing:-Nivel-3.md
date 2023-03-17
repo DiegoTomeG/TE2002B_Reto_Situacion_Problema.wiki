@@ -54,6 +54,7 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782860-0a4c78f3-d592-4789-ade0-1132b5a606cc.gif>
 
+El movimiento del personaje se realiza de izquierda a derecha usando el puerto serial y del mismo modo las teclas de arriba y abajo para moverse en el eje de las Y, además de ello con la tecla de ENTER es posible disparar a los enemigos.
 
 ## Animaciones de movimiento
 
@@ -63,6 +64,8 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 <img width="100" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806517-edd67a63-b2e7-484e-a3dd-a1fd508cf124.png>
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/94876975/225806397-35ea4ecf-ff4f-4b85-adb6-32225de3ff46.png>
+
+Las animaciones de movimiento para determinar la posición del jugador son definidas por las teclas presionadas presentes y la dirección a dónde el personaje se dirige, además de ello, se modifican si está saltando, corriendo o parado.
 
 <html><body><pre>
 &nbsp;&nbsp;<span style="color: #00B080;">if</span>(<span style="color: #D13B82;">keyPressed</span> &amp;&amp; <span style="color: #D13B82;">key</span>==<span style="color: #008DAF;">&apos; &apos;</span>){ <span style="color: #5E5E5E;">//Animaciones de disparo</span>
@@ -129,6 +132,7 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225784062-4cee20f7-fa03-4798-9d2b-6cf8909c9b4a.gif>
 
+Para determinar una colisión es necesario determinar un rango en x oye que permita evaluar si existe una colisión como se observa dentro de las líneas de código si existe una colisión se reproduce el gif correspondiente a una explosión
 
 <html><body><pre>
 &nbsp;&nbsp;<span style="color: #5E5E5E;">//Verificamos colisiones entre disparo y enemigo </span>
