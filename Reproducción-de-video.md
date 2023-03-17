@@ -18,6 +18,9 @@
 
 ### Nivel 1
 
+![image](https://user-images.githubusercontent.com/94876975/225814402-b2eb590e-3f0c-4095-a97f-822cd49e50e1.png)
+
+
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen2(){ <span style="color: #5E5E5E;">//Agregar personajes y movimiento al nivel 1</span>
 &nbsp;&nbsp;<span style="color: #CE94F0;">background</span>(0); <span style="color: #5E5E5E;">//Nuevo fondo vacio</span>
@@ -35,6 +38,9 @@
 </pre></body></html>
 
 ### Nivel 2
+
+![image](https://user-images.githubusercontent.com/94876975/225814510-37a7dad5-3ee1-4a60-b3a0-b91f89b76fb2.png)
+
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> screen3(){
