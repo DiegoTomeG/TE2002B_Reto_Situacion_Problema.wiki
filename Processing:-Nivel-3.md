@@ -185,6 +185,17 @@ Para determinar una colisión es necesario determinar un rango en x oye que perm
 
 <img width="500" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/118226099/225793540-6f1d2ccd-80f4-4082-92fd-26f887f8fd54.png>
 
+Las plataformas son objetos que se crean en el mapa con caracteristicas 
+
+<html><body><pre>
+<span style="color: #B813C0;">void</span> dibujar_plataformas() { 
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(platform, ptx1, pty1-anchoP, largoP, anchoP); 
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(platform, ptx2, pty2-anchoP, largoP, anchoP);
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #CE94F0;">image</span>(platform, ptx3, pty3-anchoP, largoP, anchoP);
+}
+
+</pre></body></html>
+
 <html><body><pre>
 <span style="color: #B813C0;">void</span> onPlatform(){ <span style="color: #5E5E5E;">//Se verifica si el jugador esta sobre plataforma</span>
 &nbsp;&nbsp;<span style="color: #00B080;">if</span>( (xP3 + 50 &gt; ptx3 &amp;&amp; xP3 +50 &lt; ptx3 + largoP) &amp;&amp; (yP3 + heightP &lt;= pty3 ) ){
@@ -209,6 +220,7 @@ Para determinar una colisión es necesario determinar un rango en x oye que perm
 
 ## Puntuación y salud
 
+Cada que existe un disparo o una colisión la cantidad de puntos y de vida incrementa o disminuye en caso de cumplirse la función, ambos valores se ven reflejados en la parte superior izquierda.
 
 <html><body><pre>
 &nbsp;&nbsp;<span style="color: #5E5E5E;">// Mostrar el contador enemigos eliminados con la fuente pixeleada</span>
