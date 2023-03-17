@@ -20,7 +20,7 @@ Previo a realizar la codificación del nivel, es esencial importar las librería
 
 </pre></body></html>
 
-ACA PONES MÁS INFO
+Las variables globales que se escriben al inicio son las siguientes; en dónde se determinan los valores para todos los personajes (Diamante, Enemigo y Bullet) es importante remarcar que este nivel contiene una barra de salud que decrementa con las colisiones de los enemigos.
 
 <html><body><pre>
 <span style="color: #656565;">//Juego&nbsp;3</span>
