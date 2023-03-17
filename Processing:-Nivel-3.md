@@ -3,6 +3,12 @@ Para el tercer nivel de nuestro juego el usuario tendrá que manipular a un terc
 
 ## Comienzo del código
 
+
+Previo a realizar la codificación del nivel, es esencial importar las librerías que de las que vamos a hacer uso. Basta con importar dichas librerías una sola vez en todo el código (lo cual se realiza desde antes de la descripción del nivel 1). Estas librerías nos permitirán usar gifs, audios y videos con el fin de mejorar la experiencia de nuestros usuarios. A continuación, mostramos algunos de los gifs que usamos para modelar el movimiento de nuestro personaje: 
+
+<img width="280" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225782621-a3d40df3-05a5-4294-9d6e-4e3ded2c57d5.gif>
+
+
 ## Movimiento del personaje
 
 ## Relación con el puerto serial 
@@ -16,3 +22,6 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 ## Plataformas
 
 ## Puntuación y salud
+
+
+
