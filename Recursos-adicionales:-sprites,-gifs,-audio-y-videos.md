@@ -29,13 +29,13 @@ Con ello fuimos trabajando cada personaje y enemigo en esta aplicación, realiza
 Para el audio y los videos que implementos, igualmente ocupamos de la herramienta de PISKEL para poder hacer Frame por Frame con los sprites del personaje Ben y los Aliens para hacer la introducción de cada nivel y la presentación inicial:
 
 
-<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 22 45 49" src="https://user-images.githubusercontent.com/118226099/225814897-08c26911-e1c0-4b85-9d4a-28b88ce6b1fa.png">
+<img width="400" alt="Captura de pantalla 2023-03-16 a la(s) 22 45 49" src="https://user-images.githubusercontent.com/118226099/225814897-08c26911-e1c0-4b85-9d4a-28b88ce6b1fa.png">
 
-<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 22 46 10" src="https://user-images.githubusercontent.com/118226099/225814934-538eb9d6-b61d-4de0-bb47-81f6afd90db9.png">
+<img width="400" alt="Captura de pantalla 2023-03-16 a la(s) 22 46 10" src="https://user-images.githubusercontent.com/118226099/225814934-538eb9d6-b61d-4de0-bb47-81f6afd90db9.png">
 
-<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 22 46 54" src="https://user-images.githubusercontent.com/118226099/225815011-5644608a-3e53-41e6-8f99-916c05667ff1.png">
+<img width="400" alt="Captura de pantalla 2023-03-16 a la(s) 22 46 54" src="https://user-images.githubusercontent.com/118226099/225815011-5644608a-3e53-41e6-8f99-916c05667ff1.png">
 
-<img width="700" alt="Captura de pantalla 2023-03-16 a la(s) 22 48 29" src="https://user-images.githubusercontent.com/118226099/225815210-d5296649-4eaf-46af-9a10-cffd739a7e0b.png">
+<img width="400" alt="Captura de pantalla 2023-03-16 a la(s) 22 48 29" src="https://user-images.githubusercontent.com/118226099/225815210-d5296649-4eaf-46af-9a10-cffd739a7e0b.png">
 
 
 Por último para los audios ocupamos de un convertidor online para poder tener los audios en mp3 y poder implementarlos en el código de processing; al igual que la fuente se descargo de internet y se metió a la carpeta del juego para poder usarla correctamente.
