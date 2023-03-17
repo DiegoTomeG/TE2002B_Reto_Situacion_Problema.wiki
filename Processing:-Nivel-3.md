@@ -151,7 +151,7 @@ Siempre y cuando el puerto serial esté habilitado la lectura de datos se hará 
 
 <img width="250" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/128020246/225784062-4cee20f7-fa03-4798-9d2b-6cf8909c9b4a.gif>
 
-Para determinar una colisión es necesario determinar un rango en x oye que permita evaluar si existe una colisión como se observa dentro de las líneas de código si existe una colisión se reproduce el gif correspondiente a una explosión
+Para determinar una colisión es necesario determinar un rango en X que permita evaluar si existe una colisión como se observa dentro de las líneas de código, si existe una colisión se reproduce el gif correspondiente a una explosión
 
 <html><body><pre>
 &nbsp;&nbsp;<span style="color: #5E5E5E;">//Verificamos colisiones entre disparo y enemigo </span>
@@ -185,7 +185,7 @@ Para determinar una colisión es necesario determinar un rango en x oye que perm
 
 <img width="500" alt="Captura de Pantalla 2022-11-25 a la(s) 17 33 22" src=https://user-images.githubusercontent.com/118226099/225793540-6f1d2ccd-80f4-4082-92fd-26f887f8fd54.png>
 
-Las plataformas son objetos que se crean en el mapa con caracteristicas 
+Las plataformas son objetos que se crean en el mapa con las mismas caracteristicas que permiten que el jugador se encuentre sobre ellas, se dibujan dentro de la funcion dibujar_plataformas().
 
 <html><body><pre>
 <span style="color: #B813C0;">void</span> dibujar_plataformas() { 
