@@ -56,6 +56,25 @@ moveBulletR&nbsp;=&nbsp;<span style="color: #30987F;">false</span>, moveBulletL 
 
 El movimiento del personaje se realiza de izquierda a derecha usando el puerto serial y del mismo modo las teclas de arriba y abajo para moverse en el eje de las Y, además de ello con la tecla de ENTER es posible disparar a los enemigos.
 
+<html><body><pre>
+<span style="color: #5E5E5E;">//Determina&nbsp;que&nbsp;teclas&nbsp;est&#225;n&nbsp;siendo&nbsp;presionadas&nbsp;&nbsp;&nbsp;</span>
+<span style="color: #B813C0;">void</span> <span style="color: #CE94F0;"><b>keyPressed</b></span>() {
+&nbsp;&nbsp;<span style="color: #00B080;">switch</span>(<span style="color: #D13B82;">keyCode</span>) {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #B813C0;">case</span> <span style="color: #0071F0;">RIGHT</span>: right = <span style="color: #B813C0;">true</span>; left = <span style="color: #B813C0;">false</span>; <span style="color: #B813C0;">break</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #B813C0;">case</span> <span style="color: #0071F0;">LEFT</span>: left = <span style="color: #B813C0;">true</span>; right = <span style="color: #B813C0;">false</span>;  <span style="color: #B813C0;">break</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #B813C0;">case</span> <span style="color: #0071F0;">UP</span>: up = <span style="color: #B813C0;">true</span>; <span style="color: #B813C0;">break</span>;
+&nbsp;&nbsp;}
+}
+<span style="color: #B813C0;">void</span> <span style="color: #CE94F0;"><b>keyReleased</b></span>() {
+&nbsp;&nbsp;<span style="color: #00B080;">switch</span>(<span style="color: #D13B82;">keyCode</span>) {
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #B813C0;">case</span> <span style="color: #0071F0;">RIGHT</span>: right = <span style="color: #B813C0;">false</span>; <span style="color: #B813C0;">break</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #B813C0;">case</span> <span style="color: #0071F0;">LEFT</span>: left = <span style="color: #B813C0;">false</span>; <span style="color: #B813C0;">break</span>;
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #B813C0;">case</span> <span style="color: #0071F0;">UP</span>: up = <span style="color: #B813C0;">false</span>; <span style="color: #B813C0;">break</span>;
+&nbsp;&nbsp;}
+}
+
+</pre></body></html>
+
 ## Animaciones de movimiento
 
 
