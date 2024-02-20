@@ -8,6 +8,7 @@ A continuación, describiremos en términos generales nuestro código en Ensambl
 ## Código
 ### Declaración de Puertos
 
+
 Declaramos los puertos que están relacionados con la comunicación con el puerto serial:
 
 ![image](https://user-images.githubusercontent.com/128020246/225716875-2c88d71e-0753-4ba0-bb52-b000bff3ec4f.png)
